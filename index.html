@@ -1,0 +1,1006 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="description" content="سلرو — افزایش فروش در دیجی‌کالا برای سلرهای جدید و حرفه‌ای. مدیریت کامل پنل، سئو محصولات، بهینه‌سازی لیستینگ و مشاوره رشد فروش."/>
+  <meta name="keywords" content="افزایش فروش دیجی کالا, مدیریت پنل دیجی کالا, سلر دیجی کالا, سئو دیجی کالا, ثبت محصول دیجی کالا, selleroo, سلرو"/>
+  <meta name="author" content="Selleroo"/>
+    <meta name="google-site-verification" content="gmcPsD3LmlaLlW1vLx6TVzC2FXG64TiY1kuxge7LM1M" />
+  <meta name="robots" content="index, follow"/>
+  <meta property="og:title" content="سلرو | افزایش فروش در دیجی‌کالا"/>
+  <meta property="og:description" content="مدیریت کامل پنل فروشندگی + سئو محصولات + افزایش فروش دیجی‌کالا"/>
+  <meta property="og:type" content="website"/>
+  <meta property="og:locale" content="fa_IR"/>
+  <title>سلرو | افزایش فروش در دیجی‌کالا برای سلرهای جدید و حرفه‌ای</title>
+    <link rel="icon" type="image/x-icon" href="favicon.ico"/>
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png"/>
+  <link rel="apple-touch-icon" href="favicon-32.png"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+  <style>
+    /* HERO */
+    .hero{min-height:100vh;padding:9rem 5% 5rem;display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:center;position:relative;overflow:hidden;background:linear-gradient(160deg,#f6f7fb 55%,#e8eeff 100%);}
+    .hero::before{content:'';position:absolute;width:500px;height:500px;border-radius:50%;background:radial-gradient(circle,rgba(26,42,108,0.07) 0%,transparent 70%);top:-100px;left:-150px;pointer-events:none;}
+    .hero::after{content:'';position:absolute;width:350px;height:350px;border-radius:50%;background:radial-gradient(circle,rgba(224,32,32,0.06) 0%,transparent 70%);bottom:-80px;right:5%;pointer-events:none;}
+    .hero-text{position:relative;z-index:2;}
+    .hero-badge{display:inline-flex;align-items:center;gap:0.5rem;background:var(--blue-light);color:var(--blue);padding:0.4rem 1rem;border-radius:100px;font-size:0.82rem;font-weight:700;margin-bottom:1.5rem;opacity:0;animation:fadeUp 0.8s 0.2s forwards;}
+    .hero-badge .dot{width:7px;height:7px;background:var(--red);border-radius:50%;animation:pulse 1.5s infinite;}
+    h1{font-size:clamp(2.2rem,4.5vw,3.8rem);font-weight:900;line-height:1.2;letter-spacing:-0.03em;color:var(--dark);opacity:0;animation:fadeUp 0.8s 0.4s forwards;}
+    h1 .accent-blue{color:var(--blue);}
+    h1 .accent-red{color:var(--red);}
+    .hero-offer{margin-top:1.5rem;background:var(--white);border-radius:16px;padding:1.2rem 1.5rem;border-right:4px solid var(--blue);opacity:0;animation:fadeUp 0.8s 0.6s forwards;box-shadow:0 4px 20px rgba(26,42,108,0.08);}
+    .hero-offer-title{font-size:0.78rem;font-weight:700;color:var(--gray);margin-bottom:0.7rem;text-transform:uppercase;letter-spacing:0.05em;}
+    .hero-offer-list{display:flex;flex-direction:column;gap:0.4rem;}
+    .offer-item{display:flex;align-items:center;gap:0.6rem;font-size:0.88rem;font-weight:600;color:var(--dark);}
+    .offer-dot{width:8px;height:8px;border-radius:50%;flex-shrink:0;}
+    .hero-actions{margin-top:2rem;display:flex;gap:1rem;align-items:center;flex-wrap:wrap;opacity:0;animation:fadeUp 0.8s 0.8s forwards;}
+    .hero-stats{margin-top:2.5rem;display:flex;gap:2rem;flex-wrap:wrap;opacity:0;animation:fadeUp 0.8s 1s forwards;}
+    .stat-item{text-align:right;}
+    .stat-num{font-size:1.8rem;font-weight:900;color:var(--dark);line-height:1;}
+    .stat-num .s-blue{color:var(--blue);}
+    .stat-num .s-red{color:var(--red);}
+    .stat-label{font-size:0.75rem;color:var(--gray);margin-top:0.2rem;}
+
+    /* HERO VISUAL */
+    .hero-visual{position:relative;z-index:2;opacity:0;animation:fadeIn 1s 0.5s forwards;}
+    .panel-mockup{background:var(--white);border-radius:20px;padding:1.5rem;box-shadow:0 20px 60px rgba(13,20,51,0.15);}
+    .panel-header{display:flex;align-items:center;justify-content:space-between;margin-bottom:1.2rem;padding-bottom:1rem;border-bottom:1px solid var(--bg2);}
+    .panel-logo-area{display:flex;align-items:center;gap:0.5rem;}
+    .panel-logo-dot{width:28px;height:28px;border-radius:7px;background:linear-gradient(135deg,#e52020,#c01010);}
+    .panel-title-lines{display:flex;flex-direction:column;gap:3px;}
+    .ptl-1{width:60px;height:7px;border-radius:3px;background:var(--dark);}
+    .ptl-2{width:40px;height:5px;border-radius:3px;background:var(--gray-light);}
+    .panel-score{background:linear-gradient(135deg,#166534,#22c55e);color:white;border-radius:8px;padding:0.3rem 0.7rem;font-size:0.72rem;font-weight:800;}
+    .panel-stats-row{display:grid;grid-template-columns:repeat(3,1fr);gap:0.7rem;margin-bottom:1rem;}
+    .ps-card{background:var(--bg);border-radius:10px;padding:0.8rem;}
+    .ps-num{font-size:1.2rem;font-weight:900;}
+    .ps-num.blue{color:var(--blue);} .ps-num.red{color:var(--red);} .ps-num.green{color:#166534;}
+    .ps-label{font-size:0.68rem;color:var(--gray);margin-top:0.2rem;}
+    .panel-products{display:flex;flex-direction:column;gap:0.5rem;}
+    .pp-item{display:flex;align-items:center;gap:0.7rem;padding:0.5rem 0.7rem;background:var(--bg);border-radius:8px;}
+    .pp-icon{width:28px;height:28px;border-radius:6px;display:flex;align-items:center;justify-content:center;font-size:0.9rem;flex-shrink:0;}
+    .pp-lines{flex:1;}
+    .pp-l1{height:6px;border-radius:3px;background:var(--dark);margin-bottom:3px;}
+    .pp-l2{height:5px;border-radius:3px;background:var(--gray-light);width:60%;}
+    .pp-status{font-size:0.65rem;font-weight:700;padding:0.2rem 0.5rem;border-radius:100px;}
+    .st-ok{background:#dcfce7;color:#166534;} .st-warn{background:#fef9c3;color:#854d0e;} .st-err{background:#fee2e2;color:#991b1b;}
+    .floating-chip{position:absolute;background:var(--white);border-radius:12px;padding:0.6rem 1rem;box-shadow:0 8px 30px rgba(0,0,0,0.12);display:flex;align-items:center;gap:0.5rem;font-size:0.78rem;font-weight:700;color:var(--dark);animation:float 3s ease-in-out infinite;}
+    .chip-1{top:-16px;right:20px;} .chip-2{bottom:20px;left:-20px;animation-delay:1.2s;}
+
+    /* TRUST BAR */
+    .trust-bar{background:var(--dark);padding:1.5rem 5%;display:flex;align-items:center;justify-content:center;gap:3rem;flex-wrap:wrap;}
+    .trust-item{display:flex;align-items:center;gap:0.6rem;color:rgba(255,255,255,0.7);font-size:0.85rem;font-weight:600;}
+    .trust-icon{font-size:1.2rem;}
+
+    /* OFFER SECTION */
+    .offer-section{background:var(--white);padding:5rem 5%;}
+    .offer-header{text-align:center;margin-bottom:3.5rem;}
+    .offer-header .section-sub{margin:0.8rem auto 0;}
+    .offer-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;}
+    .offer-card{background:var(--bg);border-radius:20px;padding:2rem 1.5rem;text-align:center;transition:all 0.3s;position:relative;overflow:hidden;}
+    .offer-card::before{content:'';position:absolute;top:0;left:0;right:0;height:4px;background:linear-gradient(90deg,var(--blue),var(--red));}
+    .offer-card:hover{transform:translateY(-6px);box-shadow:0 20px 40px rgba(26,42,108,0.1);}
+    .offer-card.featured{background:linear-gradient(135deg,var(--blue) 0%,var(--blue-mid) 100%);color:var(--white);}
+    .offer-card.featured::before{background:var(--red);}
+    .offer-card.featured p{color:rgba(255,255,255,0.7);}
+    .offer-emoji{font-size:2.5rem;margin-bottom:1rem;}
+    .offer-card h3{font-size:1rem;font-weight:800;margin-bottom:0.6rem;letter-spacing:-0.02em;}
+    .offer-card p{font-size:0.82rem;color:var(--gray);line-height:1.7;}
+    .offer-result{display:inline-block;margin-top:0.8rem;background:var(--blue-light);color:var(--blue);padding:0.25rem 0.7rem;border-radius:100px;font-size:0.72rem;font-weight:700;}
+    .offer-card.featured .offer-result{background:rgba(255,255,255,0.2);color:white;}
+
+    /* PROBLEMS */
+    .problems{background:var(--bg);}
+    .problems-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;margin-top:3rem;}
+    .problem-card{background:var(--white);border-radius:18px;padding:1.8rem;border-right:4px solid var(--red);transition:transform 0.3s,box-shadow 0.3s;}
+    .problem-card:hover{transform:translateY(-5px);box-shadow:0 16px 40px rgba(224,32,32,0.08);}
+    .problem-icon{font-size:2rem;margin-bottom:1rem;}
+    .problem-card h3{font-size:0.98rem;font-weight:800;margin-bottom:0.5rem;}
+    .problem-card p{font-size:0.84rem;color:var(--gray);line-height:1.7;}
+
+    /* HOW IT WORKS */
+    .how{background:var(--white);}
+    .how-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--border);border-radius:20px;overflow:hidden;margin-top:3rem;}
+    .how-step{background:var(--white);padding:2.5rem 2rem;transition:background 0.3s;}
+    .how-step:hover{background:var(--bg);}
+    .how-num{font-size:3rem;font-weight:900;color:var(--blue-light);line-height:1;margin-bottom:1rem;letter-spacing:-0.05em;}
+    .how-step h3{font-size:1rem;font-weight:800;margin-bottom:0.5rem;}
+    .how-step p{font-size:0.84rem;color:var(--gray);line-height:1.7;}
+
+    /* SECURITY SECTION */
+    .security{background:linear-gradient(135deg,var(--dark) 0%,#1a2a6c 100%);padding:5rem 5%;color:var(--white);}
+    .security-inner{display:grid;grid-template-columns:1fr 1fr;gap:5rem;align-items:center;}
+    .security-text .section-title{color:var(--white);}
+    .security-text .section-sub{color:rgba(255,255,255,0.6);}
+    .security-points{margin-top:2rem;display:flex;flex-direction:column;gap:1rem;}
+    .sec-point{display:flex;align-items:flex-start;gap:1rem;padding:1.2rem;background:rgba(255,255,255,0.05);border-radius:14px;border:1px solid rgba(255,255,255,0.08);}
+    .sec-icon{width:40px;height:40px;border-radius:10px;background:rgba(255,255,255,0.1);display:flex;align-items:center;justify-content:center;font-size:1.1rem;flex-shrink:0;}
+    .sec-text h4{font-size:0.92rem;font-weight:800;margin-bottom:0.3rem;}
+    .sec-text p{font-size:0.82rem;color:rgba(255,255,255,0.6);line-height:1.6;}
+    .no-portfolio-box{background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.1);border-radius:20px;padding:2.5rem;text-align:center;}
+    .no-port-icon{font-size:3rem;margin-bottom:1rem;}
+    .no-port-title{font-size:1.2rem;font-weight:800;margin-bottom:0.8rem;}
+    .no-port-text{font-size:0.88rem;color:rgba(255,255,255,0.6);line-height:1.9;margin-bottom:1.5rem;}
+    .no-port-badge{display:inline-flex;align-items:center;gap:0.5rem;background:rgba(94,206,200,0.15);color:#5ecec8;padding:0.5rem 1.2rem;border-radius:100px;font-size:0.82rem;font-weight:700;}
+
+    /* RESULTS - mock stats */
+    .results{background:var(--bg);}
+    .results-header{text-align:center;margin-bottom:3.5rem;}
+    .results-header .section-sub{margin:0.8rem auto 0;}
+    .results-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.5rem;}
+    .result-card{background:var(--white);border-radius:20px;padding:2rem;text-align:center;transition:all 0.3s;}
+    .result-card:hover{transform:translateY(-5px);box-shadow:0 16px 40px rgba(26,42,108,0.08);}
+    .result-num{font-size:2.5rem;font-weight:900;line-height:1;margin-bottom:0.5rem;}
+    .result-num.blue{color:var(--blue);} .result-num.red{color:var(--red);} .result-num.green{color:#166534;}
+    .result-label{font-size:0.82rem;color:var(--gray);line-height:1.5;}
+
+    /* PRICING */
+    .pricing{background:var(--white);}
+    .pricing-header{text-align:center;margin-bottom:3.5rem;}
+    .pricing-header .section-sub{margin:0.8rem auto 0;}
+    .pricing-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem;max-width:960px;margin:0 auto;}
+    .price-card{background:var(--bg);border-radius:24px;padding:2.5rem 2rem;position:relative;transition:transform 0.3s,box-shadow 0.3s;}
+    .price-card:hover{transform:translateY(-6px);box-shadow:0 20px 50px rgba(0,0,0,0.08);}
+    .price-card.popular{background:linear-gradient(135deg,var(--blue) 0%,var(--blue-mid) 100%);color:var(--white);transform:scale(1.04);}
+    .price-card.popular:hover{transform:scale(1.04) translateY(-6px);}
+    .popular-badge{position:absolute;top:-12px;right:50%;transform:translateX(50%);background:var(--red);color:white;padding:0.3rem 1rem;border-radius:100px;font-size:0.75rem;font-weight:800;white-space:nowrap;}
+    .price-plan{font-size:0.85rem;font-weight:700;color:var(--blue);margin-bottom:0.5rem;}
+    .price-card.popular .price-plan{color:rgba(255,255,255,0.7);}
+    .price-amount{font-size:1.6rem;font-weight:900;letter-spacing:-0.03em;margin-bottom:0.2rem;}
+    .price-unit{font-size:0.78rem;color:var(--gray);margin-bottom:1.5rem;}
+    .price-card.popular .price-unit{color:rgba(255,255,255,0.5);}
+    .price-features{list-style:none;margin-bottom:2rem;}
+    .price-features li{display:flex;align-items:center;gap:0.6rem;font-size:0.84rem;padding:0.5rem 0;color:var(--gray);border-bottom:1px solid rgba(0,0,0,0.04);}
+    .price-card.popular .price-features li{color:rgba(255,255,255,0.8);border-color:rgba(255,255,255,0.08);}
+    .price-features li::before{content:'✓';width:18px;height:18px;background:var(--blue-light);color:var(--blue);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:0.65rem;font-weight:800;flex-shrink:0;}
+    .price-card.popular .price-features li::before{background:rgba(255,255,255,0.2);color:white;}
+    .btn-price{display:block;text-align:center;padding:0.85rem;border-radius:100px;font-weight:700;font-size:0.9rem;text-decoration:none;transition:all 0.2s;border:1.5px solid var(--blue);color:var(--blue);}
+    .btn-price:hover{background:var(--blue);color:white;}
+    .price-card.popular .btn-price{background:var(--red);color:white;border-color:var(--red);}
+    .price-card.popular .btn-price:hover{background:#c01010;}
+
+    /* TESTIMONIALS */
+    .testimonials{background:var(--bg);}
+    .testimonials-header{text-align:center;margin-bottom:3.5rem;}
+    .testimonials-header .section-sub{margin:0.8rem auto 0;}
+    .testi-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem;}
+    .testi-card{background:var(--white);border-radius:20px;padding:2rem;transition:all 0.3s;border:1px solid rgba(0,0,0,0.05);}
+    .testi-card:hover{transform:translateY(-4px);box-shadow:0 16px 40px rgba(26,42,108,0.08);}
+    .stars{color:#fbbf24;font-size:0.9rem;margin-bottom:1rem;letter-spacing:2px;}
+    .testi-text{font-size:0.88rem;line-height:1.9;color:var(--gray);margin-bottom:1.5rem;}
+    .testi-author{display:flex;align-items:center;gap:0.8rem;}
+    .testi-avatar{width:40px;height:40px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:0.9rem;color:white;flex-shrink:0;}
+    .testi-name{font-weight:700;font-size:0.88rem;}
+    .testi-role{font-size:0.75rem;color:var(--gray);margin-top:0.1rem;}
+    .testi-anonymous{font-size:0.72rem;color:var(--gray-light);margin-top:0.3rem;font-style:italic;}
+
+    /* FAQ */
+    .faq{background:var(--white);}
+    .faq-inner{display:grid;grid-template-columns:1fr 1.5fr;gap:5rem;align-items:start;}
+
+    /* CONTACT FORM */
+    .contact-section{background:var(--bg);padding:5rem 5%;}
+    .contact-inner{display:grid;grid-template-columns:1fr 1fr;gap:5rem;align-items:start;}
+    .contact-info h2{font-size:clamp(1.8rem,3vw,2.5rem);font-weight:900;letter-spacing:-0.03em;margin-bottom:1rem;}
+    .contact-info p{font-size:0.95rem;color:var(--gray);line-height:1.8;margin-bottom:2rem;}
+    .contact-links{display:flex;flex-direction:column;gap:1rem;}
+    .contact-link{display:flex;align-items:center;gap:1rem;padding:1.2rem 1.5rem;background:var(--white);border-radius:14px;text-decoration:none;color:var(--dark);font-weight:700;font-size:0.92rem;transition:all 0.2s;border:1px solid rgba(0,0,0,0.06);}
+    .contact-link:hover{background:var(--blue);color:white;transform:translateX(-4px);}
+    .contact-link-icon{width:40px;height:40px;border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:1.2rem;flex-shrink:0;}
+    .contact-form{background:var(--white);border-radius:24px;padding:2.5rem;box-shadow:0 10px 40px rgba(26,42,108,0.08);}
+    .contact-form h3{font-size:1.2rem;font-weight:800;margin-bottom:1.5rem;}
+    .form-group{margin-bottom:1.2rem;}
+    .form-group label{display:block;font-size:0.85rem;font-weight:700;color:var(--dark);margin-bottom:0.5rem;}
+    .form-group input,.form-group select,.form-group textarea{width:100%;padding:0.85rem 1rem;border:1.5px solid rgba(0,0,0,0.08);border-radius:12px;font-family:Vazirmatn,sans-serif;font-size:0.9rem;color:var(--dark);background:var(--bg);transition:border-color 0.2s;outline:none;direction:rtl;}
+    .form-group input:focus,.form-group select:focus,.form-group textarea:focus{border-color:var(--blue);}
+    .form-group textarea{height:100px;resize:vertical;}
+    .form-submit{width:100%;padding:1rem;background:linear-gradient(135deg,var(--blue),var(--blue-mid));color:white;border:none;border-radius:100px;font-family:Vazirmatn,sans-serif;font-size:1rem;font-weight:800;cursor:pointer;transition:all 0.2s;}
+    .form-submit:hover{opacity:0.9;transform:translateY(-2px);}
+
+    @media(max-width:900px){
+      .hero{grid-template-columns:1fr;padding-top:7rem;}
+      .hero-visual{display:none;}
+      .offer-grid{grid-template-columns:1fr 1fr;}
+      .problems-grid{grid-template-columns:1fr;}
+      .how-grid{grid-template-columns:1fr 1fr;}
+      .security-inner{grid-template-columns:1fr;}
+      .results-grid{grid-template-columns:1fr 1fr;}
+      .pricing-grid{grid-template-columns:1fr;}
+      .price-card.popular{transform:scale(1);}
+      .testi-grid{grid-template-columns:1fr;}
+      .faq-inner{grid-template-columns:1fr;gap:2rem;}
+      .contact-inner{grid-template-columns:1fr;}
+      .trust-bar{gap:1.5rem;}
+    }
+    @media(max-width:600px){
+      .offer-grid{grid-template-columns:1fr;}
+      .how-grid{grid-template-columns:1fr;}
+      .results-grid{grid-template-columns:1fr 1fr;}
+      .hero-stats{gap:1.5rem;}
+    }
+  </style>
+
+<style id="modal-styles">
+.modal-overlay{display:none;position:fixed;inset:0;background:rgba(0,0,0,0.6);z-index:1000;align-items:center;justify-content:center;padding:1rem;backdrop-filter:blur(4px);}
+.modal-overlay.open{display:flex;}
+.modal-box{background:var(--white);border-radius:24px;padding:2.5rem;max-width:520px;width:100%;position:relative;max-height:90vh;overflow-y:auto;animation:modalIn 0.3s ease;}
+@keyframes modalIn{from{opacity:0;transform:translateY(20px) scale(0.97)}to{opacity:1;transform:translateY(0) scale(1)}}
+.modal-close{position:absolute;top:1.2rem;left:1.2rem;width:32px;height:32px;border-radius:50%;background:var(--bg);border:none;cursor:pointer;font-size:1rem;display:flex;align-items:center;justify-content:center;transition:all 0.2s;}
+.modal-close:hover{background:var(--red);color:white;}
+.modal-icon{font-size:3rem;margin-bottom:1rem;}
+.modal-tag{display:inline-block;padding:0.3rem 0.9rem;border-radius:100px;font-size:0.78rem;font-weight:700;margin-bottom:0.8rem;}
+.modal-title{font-size:1.4rem;font-weight:900;letter-spacing:-0.03em;margin-bottom:0.8rem;}
+.modal-desc{font-size:0.9rem;color:var(--gray);line-height:1.8;margin-bottom:1.5rem;}
+.modal-list{list-style:none;margin-bottom:1.8rem;}
+.modal-list li{display:flex;align-items:center;gap:0.7rem;font-size:0.87rem;padding:0.5rem 0;border-bottom:1px solid var(--bg2);color:var(--dark);}
+.modal-list li:last-child{border:none;}
+.modal-list li::before{content:'✓';width:20px;height:20px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:0.65rem;font-weight:800;flex-shrink:0;}
+.modal-actions{display:flex;gap:0.8rem;flex-wrap:wrap;}
+.modal-actions a{flex:1;text-align:center;padding:0.85rem;border-radius:100px;font-weight:700;font-size:0.9rem;text-decoration:none;transition:all 0.2s;}
+</style>
+
+<style id="mobile-fix">
+@media(max-width:768px){
+
+  /* کارت‌های تازه‌کار و حرفه‌ای */
+  #pro-grid, #new-grid {
+    grid-template-columns: 1fr !important;
+    max-width: 420px !important;
+  }
+  #pro-grid > div, #new-grid > div {
+    transform: none !important;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.1) !important;
+  }
+
+  /* بخش مزایا */
+  .benefits-inner { grid-template-columns: 1fr !important; }
+  .benefits-visual { display: none !important; }
+
+  /* بخش نتایج */
+  .results-grid { grid-template-columns: 1fr 1fr !important; }
+
+  /* بخش تیموینال */
+  .testi-grid { grid-template-columns: 1fr !important; }
+
+  /* بخش FAQ */
+  .faq-inner { grid-template-columns: 1fr !important; gap: 2rem !important; }
+
+  /* بخش تماس */
+  .contact-inner { grid-template-columns: 1fr !important; }
+
+  /* بخش خدمات 4 تایی */
+  .offer-grid { grid-template-columns: 1fr !important; }
+
+  /* بخش چالش‌ها */
+  .problems-grid { grid-template-columns: 1fr !important; }
+
+  /* بخش راه‌حل‌ها */
+  .solutions-grid { grid-template-columns: 1fr !important; }
+
+  /* بخش فرآیند */
+  .how-grid { grid-template-columns: 1fr !important; }
+
+  /* hero stats */
+  .hero-stats { gap: 1rem !important; flex-wrap: wrap; }
+
+  /* trust bar */
+  .trust-bar { flex-direction: column !important; gap: 0.8rem !important; padding: 1rem 5% !important; }
+  .trust-item { justify-content: center; }
+
+  /* CTA دکمه‌ها */
+  .cta-actions { flex-direction: column !important; align-items: center !important; }
+  .cta-actions a { width: 100% !important; text-align: center !important; }
+
+  /* footer */
+  .footer-top { grid-template-columns: 1fr !important; gap: 2rem !important; }
+  .footer-bottom { flex-direction: column !important; text-align: center !important; }
+
+  /* section padding کمتر */
+  section { padding: 3rem 5% !important; }
+}
+
+@media(max-width:480px){
+  .results-grid { grid-template-columns: 1fr !important; }
+  .hero-actions { flex-direction: column !important; }
+  .hero-actions a { width: 100% !important; text-align: center !important; }
+}
+</style>
+<style id="logo-anim">
+@keyframes logoPopIn{0%{transform:translateY(-50%) scaleX(0);opacity:0}100%{transform:translateY(-50%) scaleX(1);opacity:1}}
+@keyframes logoPopOut{0%{transform:translateY(-50%) scaleX(1);opacity:1}100%{transform:translateY(-50%) scaleX(0);opacity:0}}
+</style>
+</head>
+<body>
+
+<nav id="navbar" role="navigation">
+  <a href="index.html" class="nav-logo" style="position:relative;overflow:visible">
+    <img src="logo.png" alt="سلرو" style="height:44px;width:auto;object-fit:contain"/>
+    <span id="logo-popup" style="position:absolute;right:52px;top:50%;transform:translateY(-50%) scaleX(0);transform-origin:right center;background:linear-gradient(135deg,var(--blue),var(--blue-mid));color:white;padding:0.35rem 0.9rem;border-radius:100px;font-size:0.8rem;font-weight:800;white-space:nowrap;box-shadow:0 4px 16px rgba(26,42,108,0.3);pointer-events:none;opacity:0">سلرو</span>
+  </a>
+    <ul class="nav-links">
+    <li><a href="index.html#offer">خدمات</a></li>
+    <li><a href="index.html#new-sellers">تازه‌کارها</a></li>
+    <li><a href="index.html#pro-sellers">حرفه‌ای‌ها</a></li>
+    <li><a href="about.html">درباره ما</a></li>
+    <li><a href="blog/index.html">بلاگ</a></li>
+    <li><a href="index.html#contact" class="nav-cta">مشاوره رایگان</a></li>
+  </ul>
+  <button class="hamburger"><span></span><span></span><span></span></button>
+</nav>
+<div class="mobile-menu">
+  <a href="index.html#offer">خدمات</a>
+  <a href="index.html#new-sellers">تازه‌کارها</a>
+  <a href="index.html#pro-sellers">حرفه‌ای‌ها</a>
+  <a href="about.html">درباره ما</a>
+  <a href="blog/index.html">بلاگ</a>
+  <a href="index.html#contact">مشاوره رایگان</a>
+</div>
+
+<main>
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="hero-text">
+    <div class="hero-badge"><div class="dot"></div> متخصص فروشندگان دیجی‌کالا</div>
+    <h1>افزایش فروش در دیجی‌کالا برای سلرهای جدید و حرفه‌ای</h1>
+    <div class="hero-offer">
+      <div class="hero-offer-title">آنچه برای شما انجام می‌دهیم:</div>
+      <div class="hero-offer-list">
+        <div class="offer-item"><div class="offer-dot" style="background:var(--blue)"></div>مدیریت کامل پنل فروشندگی دیجی‌کالا</div>
+        <div class="offer-item"><div class="offer-dot" style="background:var(--red)"></div>سئو و بهینه‌سازی صفحات محصول</div>
+        <div class="offer-item"><div class="offer-dot" style="background:#166534"></div>افزایش فروش + بهینه‌سازی قیمت</div>
+        <div class="offer-item"><div class="offer-dot" style="background:#854d0e"></div>رفع خطا، تیکت‌ها و هشدارهای پنل</div>
+      </div>
+    </div>
+    <div class="hero-actions">
+      <a href="#contact" class="btn-primary">شروع همکاری</a>
+      <a href="tel:09103448593" class="btn-outline">📞 مشاوره رایگان</a>
+    </div>
+    <div class="hero-stats">
+      <div class="stat-item"><div class="stat-num"><span class="s-blue">۵۰۰</span>+</div><div class="stat-label">فروشنده موفق</div></div>
+      <div class="stat-item"><div class="stat-num"><span class="s-red">۳×</span></div><div class="stat-label">میانگین رشد فروش</div></div>
+      <div class="stat-item"><div class="stat-num"><span class="s-blue">۹۸</span>٪</div><div class="stat-label">رضایت مشتریان</div></div>
+    </div>
+  </div>
+  <div class="hero-visual">
+    <div style="position:relative">
+      <div class="panel-mockup">
+        <div class="panel-header">
+          <div class="panel-logo-area">
+            <div class="panel-logo-dot"></div>
+            <div class="panel-title-lines"><div class="ptl-1"></div><div class="ptl-2"></div></div>
+          </div>
+          <div class="panel-score">امتیاز: ۹۶٪ ↑</div>
+        </div>
+        <div class="panel-stats-row">
+          <div class="ps-card"><div class="ps-num green">+۱۸۴٪</div><div class="ps-label">رشد فروش</div></div>
+          <div class="ps-card"><div class="ps-num blue">۳۴۸</div><div class="ps-label">محصول فعال</div></div>
+          <div class="ps-card"><div class="ps-num red">۰</div><div class="ps-label">تیکت باز</div></div>
+        </div>
+        <div class="panel-products">
+          <div class="pp-item"><div class="pp-icon" style="background:#e8f5e9">📦</div><div class="pp-lines"><div class="pp-l1" style="width:75%"></div><div class="pp-l2"></div></div><div class="pp-status st-ok">فعال</div></div>
+          <div class="pp-item"><div class="pp-icon" style="background:#e3f2fd">📱</div><div class="pp-lines"><div class="pp-l1" style="width:85%"></div><div class="pp-l2"></div></div><div class="pp-status st-ok">فعال</div></div>
+          <div class="pp-item"><div class="pp-icon" style="background:#fff8e1">👟</div><div class="pp-lines"><div class="pp-l1" style="width:60%"></div><div class="pp-l2"></div></div><div class="pp-status st-ok">فعال</div></div>
+          <div class="pp-item"><div class="pp-icon" style="background:#f3e5f5">🎧</div><div class="pp-lines"><div class="pp-l1" style="width:70%"></div><div class="pp-l2"></div></div><div class="pp-status st-ok">فعال</div></div>
+        </div>
+      </div>
+      <div class="floating-chip chip-1">⚡ مدیریت روزانه</div>
+      <div class="floating-chip chip-2">📈 فروش ۳ برابر شد</div>
+    </div>
+  </div>
+</section>
+
+<!-- TRUST BAR -->
+<div class="trust-bar">
+  <div class="trust-item"><span class="trust-icon">🔒</span> اطلاعات شما محفوظ است</div>
+  <div class="trust-item"><span class="trust-icon">⚡</span> شروع در کمتر از ۲۴ ساعت</div>
+  <div class="trust-item"><span class="trust-icon">🎯</span> تخصصی دیجی‌کالا</div>
+  <div class="trust-item"><span class="trust-icon">✅</span> بدون قرارداد اجباری</div>
+  <div class="trust-item"><span class="trust-icon">📊</span> گزارش شفاف</div>
+</div>
+
+<!-- OFFER / SERVICES -->
+<section class="offer-section" id="offer">
+  <div class="offer-header reveal">
+    <div class="section-tag">خدمات تخصصی</div>
+    <h2 class="section-title">دقیقاً چه کاری برای شما انجام می‌دهیم؟</h2>
+    <p class="section-sub">چهار خدمت اصلی که فروش شما را در دیجی‌کالا متحول می‌کند.</p>
+  </div>
+  <div class="offer-grid">
+    <div class="offer-card reveal">
+      <div class="offer-emoji">📦</div>
+      <h3>مدیریت محصول</h3>
+      <p>ثبت، ویرایش و بهینه‌سازی محصولات با اطلاعات کامل، تصاویر حرفه‌ای و موجودی دقیق.</p>
+      <span class="offer-result">نتیجه: کاهش کنسلی</span>
+    </div>
+    <div class="offer-card featured reveal">
+      <div class="offer-emoji">🔍</div>
+      <h3>سئو دیجی‌کالا</h3>
+      <p>بهینه‌سازی صفحات محصول با کلمات کلیدی پرفروش تا محصولتان در صدر نتایج دیجی‌کالا باشد.</p>
+      <span class="offer-result">نتیجه: دیده شدن بیشتر</span>
+    </div>
+    <div class="offer-card reveal">
+      <div class="offer-emoji">📈</div>
+      <h3>افزایش فروش</h3>
+      <p>قیمت‌گذاری هوشمند، تحلیل رقبا و استراتژی فروش برای رشد مستمر درآمد شما.</p>
+      <span class="offer-result">نتیجه: درآمد بیشتر</span>
+    </div>
+    <div class="offer-card reveal">
+      <div class="offer-emoji">🛡️</div>
+      <h3>مدیریت پنل</h3>
+      <p>رسیدگی به تیکت‌ها، رفع خطاها، مدیریت موجودی و حفظ امتیاز بالای پنل فروشندگی.</p>
+      <span class="offer-result">نتیجه: امتیاز بالا</span>
+    </div>
+  </div>
+</section>
+
+
+<!-- NEW SELLERS -->
+<section style="background:var(--white);padding:5rem 5%" id="new-sellers">
+  <div class="reveal" style="text-align:center;margin-bottom:3rem">
+    <div class="section-tag">ویژه تازه‌کارها</div>
+    <h2 class="section-title">می‌خواهید سلر دیجی‌کالا شوید؟</h2>
+    <p class="section-sub" style="margin:0.8rem auto 0">از صفر تا اولین فروش — ما کنارتان هستیم.</p>
+  </div>
+  <div class="reveal" style="display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem;max-width:960px;margin:0 auto" id="new-grid">
+
+    <!-- کارت ۱: ساخت اکانت -->
+    <div style="background:var(--bg);border-radius:24px;padding:2.5rem 2rem;position:relative;overflow:hidden;border-top:4px solid var(--blue);cursor:pointer;transition:transform 0.3s,box-shadow 0.3s" onclick="openModal('modal-account')" onmouseover="this.style.transform='translateY(-6px)';this.style.boxShadow='0 20px 40px rgba(26,42,108,0.1)'" onmouseout="this.style.transform='';this.style.boxShadow=''">
+      <div style="font-size:2.5rem;margin-bottom:1rem">🆔</div>
+      <div style="font-size:0.82rem;font-weight:700;color:var(--blue);margin-bottom:0.5rem">سرویس پایه</div>
+      <h3 style="font-size:1.1rem;font-weight:900;letter-spacing:-0.02em;margin-bottom:0.5rem">ساخت اکانت سلر</h3>
+      <div style="font-size:1.3rem;font-weight:900;color:var(--dark);margin-bottom:0.3rem">۵۰۰هزار — ۱میلیون</div>
+      <div style="font-size:0.78rem;color:var(--gray);margin-bottom:1.5rem">یک‌بار — تحویل کامل پنل</div>
+      <ul style="list-style:none;margin-bottom:2rem">
+        <li style="display:flex;align-items:center;gap:0.6rem;font-size:0.84rem;color:var(--gray);padding:0.45rem 0;border-bottom:1px solid rgba(0,0,0,0.04)"><span style="color:var(--blue);font-weight:800">✓</span>ثبت‌نام در پنل فروشندگان</li>
+        <li style="display:flex;align-items:center;gap:0.6rem;font-size:0.84rem;color:var(--gray);padding:0.45rem 0;border-bottom:1px solid rgba(0,0,0,0.04)"><span style="color:var(--blue);font-weight:800">✓</span>تکمیل اطلاعات شرکت/فردی</li>
+        <li style="display:flex;align-items:center;gap:0.6rem;font-size:0.84rem;color:var(--gray);padding:0.45rem 0;border-bottom:1px solid rgba(0,0,0,0.04)"><span style="color:var(--blue);font-weight:800">✓</span>بارگذاری مدارک</li>
+        <li style="display:flex;align-items:center;gap:0.6rem;font-size:0.84rem;color:var(--gray);padding:0.45rem 0"><span style="color:var(--blue);font-weight:800">✓</span>تحویل پنل آماده به شما</li>
+      </ul>
+      <a href="services/account.html" onclick="event.stopPropagation()" style="display:block;text-align:center;padding:0.7rem;border-radius:100px;font-weight:600;font-size:0.82rem;text-decoration:none;color:var(--gray);margin-bottom:0.5rem">بیشتر بدانید ←</a>
+    <a href="#contact" onclick="event.stopPropagation()" style="display:block;text-align:center;padding:0.85rem;border-radius:100px;font-weight:700;font-size:0.9rem;text-decoration:none;border:1.5px solid var(--blue);color:var(--blue);transition:all 0.2s" onmouseover="this.style.background='var(--blue)';this.style.color='white'" onmouseout="this.style.background='';this.style.color='var(--blue)'">استعلام قیمت</a>
+    </div>
+
+    <!-- کارت ۲: ساخت اکانت + آموزش -->
+    <div style="background:linear-gradient(135deg,var(--blue) 0%,var(--blue-mid) 100%);border-radius:24px;padding:2.5rem 2rem;position:relative;overflow:hidden;transform:scale(1.04);box-shadow:0 20px 50px rgba(26,42,108,0.25);cursor:pointer;transition:transform 0.3s,box-shadow 0.3s" onclick="openModal('modal-training')" onmouseover="this.style.transform='scale(1.04) translateY(-6px)'" onmouseout="this.style.transform='scale(1.04)'">
+      <div style="position:absolute;top:-12px;right:50%;transform:translateX(50%);background:var(--red);color:white;padding:0.3rem 1rem;border-radius:100px;font-size:0.75rem;font-weight:800;white-space:nowrap">پیشنهاد ویژه</div>
+      <div style="font-size:2.5rem;margin-bottom:1rem">🎓</div>
+      <div style="font-size:0.82rem;font-weight:700;color:rgba(255,255,255,0.7);margin-bottom:0.5rem">سرویس کامل</div>
+      <h3 style="font-size:1.1rem;font-weight:900;letter-spacing:-0.02em;margin-bottom:0.5rem;color:white">اکانت + آموزش کامل</h3>
+      <div style="font-size:1rem;font-weight:900;color:white;margin-bottom:0.3rem;line-height:1.4">۵ تا ۱۰میلیون<br/><span style="font-size:0.72rem;font-weight:500;opacity:0.7">(حضوری/غیرحضوری)</span></div>
+      <div style="font-size:0.78rem;color:rgba(255,255,255,0.5);margin-bottom:1.5rem">شامل ساخت اکانت + آموزش کامل پنل</div>
+      <ul style="list-style:none;margin-bottom:2rem">
+        <li style="display:flex;align-items:center;gap:0.6rem;font-size:0.84rem;color:rgba(255,255,255,0.8);padding:0.45rem 0;border-bottom:1px solid rgba(255,255,255,0.08)"><span style="color:white;font-weight:800">✓</span>همه موارد پلن پایه</li>
+        <li style="display:flex;align-items:center;gap:0.6rem;font-size:0.84rem;color:rgba(255,255,255,0.8);padding:0.45rem 0;border-bottom:1px solid rgba(255,255,255,0.08)"><span style="color:white;font-weight:800">✓</span>آموزش کامل پنل فروشندگی</li>
+        <li style="display:flex;align-items:center;gap:0.6rem;font-size:0.84rem;color:rgba(255,255,255,0.8);padding:0.45rem 0;border-bottom:1px solid rgba(255,255,255,0.08)"><span style="color:white;font-weight:800">✓</span>نحوه ثبت و بهینه‌سازی محصول</li>
+        <li style="display:flex;align-items:center;gap:0.6rem;font-size:0.84rem;color:rgba(255,255,255,0.8);padding:0.45rem 0"><span style="color:white;font-weight:800">✓</span>پشتیبانی ۱ ماهه رایگان</li>
+      </ul>
+      <a href="services/training.html" onclick="event.stopPropagation()" style="display:block;text-align:center;padding:0.7rem;border-radius:100px;font-weight:600;font-size:0.82rem;text-decoration:none;color:rgba(255,255,255,0.7);margin-bottom:0.5rem">بیشتر بدانید ←</a>
+    <a href="#contact" onclick="event.stopPropagation()" style="display:block;text-align:center;padding:0.85rem;border-radius:100px;font-weight:700;font-size:0.9rem;text-decoration:none;background:var(--red);color:white;border:none">استعلام قیمت</a>
+    </div>
+
+    <!-- کارت ۳: اکانت + آموزش + همکاری -->
+    <div style="background:var(--bg);border-radius:24px;padding:2.5rem 2rem;position:relative;overflow:hidden;border-top:4px solid var(--red);cursor:pointer;transition:transform 0.3s,box-shadow 0.3s" onclick="openModal('modal-fullmanage')" onmouseover="this.style.transform='translateY(-6px)';this.style.boxShadow='0 20px 40px rgba(224,32,32,0.1)'" onmouseout="this.style.transform='';this.style.boxShadow=''">
+      <div style="font-size:2.5rem;margin-bottom:1rem">🚀</div>
+      <div style="font-size:0.82rem;font-weight:700;color:var(--red);margin-bottom:0.5rem">سرویس VIP</div>
+      <h3 style="font-size:1.1rem;font-weight:900;letter-spacing:-0.02em;margin-bottom:0.5rem">اکانت + آموزش + مدیریت</h3>
+      <div style="font-size:1.3rem;font-weight:900;color:var(--dark);margin-bottom:0.3rem">۱۵ تا ۲۰ میلیون</div>
+      <div style="font-size:0.78rem;color:var(--gray);margin-bottom:1.5rem">یک‌بار — از صفر تا فروش</div>
+      <ul style="list-style:none;margin-bottom:2rem">
+        <li style="display:flex;align-items:center;gap:0.6rem;font-size:0.84rem;color:var(--gray);padding:0.45rem 0;border-bottom:1px solid rgba(0,0,0,0.04)"><span style="color:var(--red);font-weight:800">✓</span>همه موارد پلن قبلی</li>
+        <li style="display:flex;align-items:center;gap:0.6rem;font-size:0.84rem;color:var(--gray);padding:0.45rem 0;border-bottom:1px solid rgba(0,0,0,0.04)"><span style="color:var(--red);font-weight:800">✓</span>مدیریت کامل پنل ماهانه</li>
+        <li style="display:flex;align-items:center;gap:0.6rem;font-size:0.84rem;color:var(--gray);padding:0.45rem 0;border-bottom:1px solid rgba(0,0,0,0.04)"><span style="color:var(--red);font-weight:800">✓</span>ثبت اولین محصولات</li>
+        <li style="display:flex;align-items:center;gap:0.6rem;font-size:0.84rem;color:var(--gray);padding:0.45rem 0"><span style="color:var(--red);font-weight:800">✓</span>مشاوره رشد فروش</li>
+      </ul>
+      <a href="services/full-manage.html" onclick="event.stopPropagation()" style="display:block;text-align:center;padding:0.7rem;border-radius:100px;font-weight:600;font-size:0.82rem;text-decoration:none;color:var(--gray);margin-bottom:0.5rem">بیشتر بدانید ←</a>
+    <a href="#contact" onclick="event.stopPropagation()" style="display:block;text-align:center;padding:0.85rem;border-radius:100px;font-weight:700;font-size:0.9rem;text-decoration:none;border:1.5px solid var(--red);color:var(--red);transition:all 0.2s" onmouseover="this.style.background='var(--red)';this.style.color='white'" onmouseout="this.style.background='';this.style.color='var(--red)'">استعلام قیمت</a>
+    </div>
+
+  </div>
+  <p class="reveal" style="text-align:center;margin-top:2rem;font-size:0.85rem;color:var(--gray)">🔒 تمام قیمت‌ها بر اساس نیاز شما تعیین می‌شود — مشاوره اولیه کاملاً رایگان است.</p>
+</section>
+
+
+<!-- PRO SELLERS -->
+<section style="background:var(--bg);padding:5rem 5%" id="pro-sellers">
+  <div class="reveal" style="text-align:center;margin-bottom:3rem">
+    <div class="section-tag">ویژه سلرهای حرفه‌ای</div>
+    <h2 class="section-title">اکانت دارید؟ ما مدیریتش می‌کنیم</h2>
+    <p class="section-sub" style="margin:0.8rem auto 0">برای فروشندگانی که پنل دارند ولی وقت یا تخصص مدیریت کامل آن را ندارند.</p>
+  </div>
+  <div class="reveal" style="display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem;max-width:1000px;margin:0 auto" id="pro-grid">
+
+    <!-- کارت ۱: پایه -->
+    <div style="background:var(--white);border-radius:24px;padding:2.5rem 2rem;position:relative;overflow:hidden;border-top:4px solid var(--blue);cursor:pointer;transition:transform 0.3s,box-shadow 0.3s" onclick="openModal('modal-pro-basic')" onmouseover="this.style.transform='translateY(-6px)';this.style.boxShadow='0 20px 40px rgba(26,42,108,0.1)'" onmouseout="this.style.transform='';this.style.boxShadow=''">
+      <div style="font-size:2.5rem;margin-bottom:1rem">⚙️</div>
+      <div style="font-size:0.82rem;font-weight:700;color:var(--blue);margin-bottom:0.5rem">پلن پایه</div>
+      <h3 style="font-size:1.05rem;font-weight:900;letter-spacing:-0.02em;margin-bottom:0.5rem">مدیریت پنل + رفع خطا</h3>
+      <div style="font-size:1.3rem;font-weight:900;color:var(--dark);margin-bottom:0.3rem">۵ تا ۱۰م/ماه</div>
+      <div style="font-size:0.78rem;color:var(--gray);margin-bottom:1.5rem">ماهانه — برای پنل‌های فعال</div>
+      <ul style="list-style:none;margin-bottom:1.5rem">
+        <li style="display:flex;align-items:center;gap:0.6rem;font-size:0.83rem;color:var(--gray);padding:0.4rem 0;border-bottom:1px solid rgba(0,0,0,0.04)"><span style="color:var(--blue);font-weight:800;flex-shrink:0">✓</span>مدیریت روزانه پنل</li>
+        <li style="display:flex;align-items:center;gap:0.6rem;font-size:0.83rem;color:var(--gray);padding:0.4rem 0;border-bottom:1px solid rgba(0,0,0,0.04)"><span style="color:var(--blue);font-weight:800;flex-shrink:0">✓</span>رفع فوری خطاها و هشدارها</li>
+        <li style="display:flex;align-items:center;gap:0.6rem;font-size:0.83rem;color:var(--gray);padding:0.4rem 0;border-bottom:1px solid rgba(0,0,0,0.04)"><span style="color:var(--blue);font-weight:800;flex-shrink:0">✓</span>پاسخ به تیکت‌های دیجی‌کالا</li>
+        <li style="display:flex;align-items:center;gap:0.6rem;font-size:0.83rem;color:var(--gray);padding:0.4rem 0"><span style="color:var(--blue);font-weight:800;flex-shrink:0">✓</span>گزارش ماهانه</li>
+      </ul>
+      <a href="services/pro-basic.html" onclick="event.stopPropagation()" style="display:block;text-align:center;padding:0.7rem;border-radius:100px;font-weight:600;font-size:0.82rem;text-decoration:none;color:var(--gray);margin-bottom:0.5rem">بیشتر بدانید ←</a>
+      <a href="#contact" onclick="event.stopPropagation()" style="display:block;text-align:center;padding:0.85rem;border-radius:100px;font-weight:700;font-size:0.9rem;text-decoration:none;border:1.5px solid var(--blue);color:var(--blue);transition:all 0.2s" onmouseover="this.style.background='var(--blue)';this.style.color='white'" onmouseout="this.style.background='';this.style.color='var(--blue)'">استعلام قیمت</a>
+    </div>
+
+    <!-- کارت ۲: حرفه‌ای (جدید) -->
+    <div style="background:linear-gradient(135deg,var(--blue) 0%,var(--blue-mid) 100%);border-radius:24px;padding:2.5rem 2rem;position:relative;overflow:hidden;cursor:pointer;transition:transform 0.3s,box-shadow 0.3s;transform:scale(1.04);box-shadow:0 16px 40px rgba(26,42,108,0.25)" onclick="openModal('modal-pro-mid')" onmouseover="this.style.transform='scale(1.04) translateY(-6px)'" onmouseout="this.style.transform='scale(1.04)'">
+      <div style="position:absolute;top:-12px;right:50%;transform:translateX(50%);background:var(--red);color:white;padding:0.3rem 1rem;border-radius:100px;font-size:0.75rem;font-weight:800;white-space:nowrap">محبوب‌ترین</div>
+      <div style="font-size:2.5rem;margin-bottom:1rem">🚀</div>
+      <div style="font-size:0.82rem;font-weight:700;color:rgba(255,255,255,0.7);margin-bottom:0.5rem">پلن حرفه‌ای</div>
+      <h3 style="font-size:1.05rem;font-weight:900;letter-spacing:-0.02em;margin-bottom:0.5rem;color:white">مدیریت + سئو + گزارش</h3>
+      <div style="font-size:1.3rem;font-weight:900;color:white;margin-bottom:0.3rem">۱۰ تا ۲۰م/ماه</div>
+      <div style="font-size:0.78rem;color:rgba(255,255,255,0.5);margin-bottom:1.5rem">ماهانه — رشد + مدیریت</div>
+      <ul style="list-style:none;margin-bottom:1.5rem">
+        <li style="display:flex;align-items:center;gap:0.6rem;font-size:0.83rem;color:rgba(255,255,255,0.85);padding:0.4rem 0;border-bottom:1px solid rgba(255,255,255,0.1)"><span style="color:white;font-weight:800;flex-shrink:0">✓</span>همه موارد پلن پایه</li>
+        <li style="display:flex;align-items:center;gap:0.6rem;font-size:0.83rem;color:rgba(255,255,255,0.85);padding:0.4rem 0;border-bottom:1px solid rgba(255,255,255,0.1)"><span style="color:white;font-weight:800;flex-shrink:0">✓</span>سئو و بهینه‌سازی محصولات</li>
+        <li style="display:flex;align-items:center;gap:0.6rem;font-size:0.83rem;color:rgba(255,255,255,0.85);padding:0.4rem 0;border-bottom:1px solid rgba(255,255,255,0.1)"><span style="color:white;font-weight:800;flex-shrink:0">✓</span>گزارش هفتگی تخصصی</li>
+        <li style="display:flex;align-items:center;gap:0.6rem;font-size:0.83rem;color:rgba(255,255,255,0.85);padding:0.4rem 0"><span style="color:white;font-weight:800;flex-shrink:0">✓</span>قیمت‌گذاری هوشمند</li>
+      </ul>
+      <a href="services/pro-mid.html" onclick="event.stopPropagation()" style="display:block;text-align:center;padding:0.7rem;border-radius:100px;font-weight:600;font-size:0.82rem;text-decoration:none;color:rgba(255,255,255,0.7);margin-bottom:0.5rem">بیشتر بدانید ←</a>
+      <a href="#contact" onclick="event.stopPropagation()" style="display:block;text-align:center;padding:0.85rem;border-radius:100px;font-weight:700;font-size:0.9rem;text-decoration:none;background:var(--red);color:white;border:none">استعلام قیمت</a>
+    </div>
+
+    <!-- کارت ۳: VIP -->
+    <div style="background:linear-gradient(135deg,var(--dark) 0%,#1a2a6c 60%,#8b0000 100%);border-radius:24px;padding:2.5rem 2rem;position:relative;overflow:hidden;cursor:pointer;transition:transform 0.3s,box-shadow 0.3s;box-shadow:0 10px 40px rgba(13,20,51,0.2)" onclick="openModal('modal-pro-vip')" onmouseover="this.style.transform='translateY(-6px)';this.style.boxShadow='0 24px 50px rgba(13,20,51,0.3)'" onmouseout="this.style.transform='';this.style.boxShadow='0 10px 40px rgba(13,20,51,0.2)'">
+      <div style="font-size:2.5rem;margin-bottom:1rem">🏆</div>
+      <div style="font-size:0.82rem;font-weight:700;color:rgba(255,255,255,0.6);margin-bottom:0.5rem">سلر VIP</div>
+      <h3 style="font-size:1.05rem;font-weight:900;letter-spacing:-0.02em;margin-bottom:0.5rem;color:white">همه خدمات یکجا</h3>
+      <div style="font-size:1.3rem;font-weight:900;color:white;margin-bottom:0.3rem">۲۰ تا ۳۰م/ماه</div>
+      <div style="font-size:0.78rem;color:rgba(255,255,255,0.5);margin-bottom:1.5rem">ماهانه — مدیریت کامل و رشد</div>
+      <ul style="list-style:none;margin-bottom:1.5rem">
+        <li style="display:flex;align-items:center;gap:0.6rem;font-size:0.83rem;color:rgba(255,255,255,0.85);padding:0.4rem 0;border-bottom:1px solid rgba(255,255,255,0.08)"><span style="color:#ff6b6b;font-weight:800;flex-shrink:0">✓</span>همه موارد پلن حرفه‌ای</li>
+        <li style="display:flex;align-items:center;gap:0.6rem;font-size:0.83rem;color:rgba(255,255,255,0.85);padding:0.4rem 0;border-bottom:1px solid rgba(255,255,255,0.08)"><span style="color:#ff6b6b;font-weight:800;flex-shrink:0">✓</span>مشاوره افزایش فروش</li>
+        <li style="display:flex;align-items:center;gap:0.6rem;font-size:0.83rem;color:rgba(255,255,255,0.85);padding:0.4rem 0;border-bottom:1px solid rgba(255,255,255,0.08)"><span style="color:#ff6b6b;font-weight:800;flex-shrink:0">✓</span>تحلیل رقبا</li>
+        <li style="display:flex;align-items:center;gap:0.6rem;font-size:0.83rem;color:rgba(255,255,255,0.85);padding:0.4rem 0"><span style="color:#ff6b6b;font-weight:800;flex-shrink:0">✓</span>مدیر اختصاصی پنل</li>
+      </ul>
+      <a href="services/pro-vip.html" onclick="event.stopPropagation()" style="display:block;text-align:center;padding:0.7rem;border-radius:100px;font-weight:600;font-size:0.82rem;text-decoration:none;color:rgba(255,255,255,0.6);margin-bottom:0.5rem">بیشتر بدانید ←</a>
+      <a href="#contact" onclick="event.stopPropagation()" style="display:block;text-align:center;padding:0.85rem;border-radius:100px;font-weight:700;font-size:0.9rem;text-decoration:none;background:var(--red);color:white;border:none">استعلام قیمت</a>
+    </div>
+
+  </div>
+  <p class="reveal" style="text-align:center;margin-top:2rem;font-size:0.85rem;color:var(--gray)">🔒 اطلاعات پنل شما محفوظ است — دسترسی محدود و امن می‌گیریم.</p>
+</section>
+
+<!-- PROBLEMS -->
+<section class="problems" id="problems">
+  <div class="reveal" style="text-align:center;margin-bottom:1rem">
+    <div class="section-tag red">چالش‌های شما</div>
+    <h2 class="section-title">آیا این مشکلات آشنا هستند؟</h2>
+    <p class="section-sub" style="margin:0.8rem auto 0">اکثر فروشندگان دیجی‌کالا با همین چالش‌ها دست‌وپنجه نرم می‌کنند.</p>
+  </div>
+  <div class="problems-grid">
+    <div class="problem-card reveal"><div class="problem-icon">⏰</div><h3>وقت ندارم پنل رو مدیریت کنم</h3><p>بین تأمین کالا، انبار و زندگی شخصی، وقتی برای پنل نمی‌ماند.</p></div>
+    <div class="problem-card reveal"><div class="problem-icon">📉</div><h3>امتیاز پنلم داره میاد پایین</h3><p>تیکت‌های بی‌جواب و خطاهای رسیدگی‌نشده امتیاز پنل را کاهش می‌دهد.</p></div>
+    <div class="problem-card reveal"><div class="problem-icon">🔴</div><h3>محصولاتم دیده نمی‌شن</h3><p>بدون سئو درست، محصولات در صفحات آخر دیجی‌کالا می‌مانند.</p></div>
+    <div class="problem-card reveal"><div class="problem-icon">💸</div><h3>فروشم راکده</h3><p>نمی‌دانم قیمت‌گذاری درست چیست و چطور رقبا را آنالیز کنم.</p></div>
+    <div class="problem-card reveal"><div class="problem-icon">😰</div><h3>از کجا شروع کنم؟</h3><p>تازه‌کار هستم و نمی‌دانم چطور اکانت بزنم و اولین محصول را ثبت کنم.</p></div>
+    <div class="problem-card reveal"><div class="problem-icon">📩</div><h3>تیکت‌ها جواب نمی‌گیرن</h3><p>درخواست‌های دیجی‌کالا را نمی‌دانم چطور پیگیری کنم.</p></div>
+  </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section class="how" id="how">
+  <div class="reveal" style="text-align:center;margin-bottom:1rem">
+    <div class="section-tag">فرآیند کار</div>
+    <h2 class="section-title">از تماس تا نتیجه</h2>
+    <p class="section-sub" style="margin:0.8rem auto 0">شروع همکاری ساده و سریع است.</p>
+  </div>
+  <div class="how-grid reveal">
+    <div class="how-step"><div class="how-num">۰۱</div><h3>مشاوره رایگان</h3><p>پنل فعلی شما را بررسی می‌کنیم، مشکلات را شناسایی و پیشنهاد می‌دهیم.</p></div>
+    <div class="how-step"><div class="how-num">۰۲</div><h3>انتخاب پلن</h3><p>پلن مناسب نیاز شما را انتخاب می‌کنید — بدون قرارداد پیچیده.</p></div>
+    <div class="how-step"><div class="how-num">۰۳</div><h3>تحویل دسترسی</h3><p>دسترسی محدود و امن به پنل می‌دهید. رمز اصلی شما نزد خودتان می‌ماند.</p></div>
+    <div class="how-step"><div class="how-num">۰۴</div><h3>رشد فروش</h3><p>تیم ما پنل را مدیریت می‌کند و گزارش منظم می‌دهد. شما نتیجه می‌بینید.</p></div>
+  </div>
+</section>
+
+<!-- SECURITY / NO PORTFOLIO -->
+<section class="security" id="security">
+  <div class="security-inner">
+    <div class="security-text reveal">
+      <div class="section-tag" style="background:rgba(255,255,255,0.1);color:rgba(255,255,255,0.9)">امنیت و اعتماد</div>
+      <h2 class="section-title">اطلاعات شما<br/>نزد ما محفوظ است</h2>
+      <p class="section-sub">امنیت اطلاعات سلرها برای ما اولویت اول است.</p>
+      <div class="security-points">
+        <div class="sec-point"><div class="sec-icon">🔐</div><div class="sec-text"><h4>دسترسی محدود</h4><p>فقط دسترسی عملیاتی می‌گیریم — رمز اصلی و اطلاعات مالی پیش خودتان می‌ماند.</p></div></div>
+        <div class="sec-point"><div class="sec-icon">🤝</div><div class="sec-text"><h4>تعهد محرمانگی</h4><p>قرارداد محرمانگی کامل — اطلاعات پنل شما هرگز با کسی به اشتراک گذاشته نمی‌شود.</p></div></div>
+        <div class="sec-point"><div class="sec-icon">🔄</div><div class="sec-text"><h4>قطع دسترسی فوری</h4><p>هر زمان خواستید می‌توانید فوری دسترسی را قطع کنید — بدون هیچ محدودیتی.</p></div></div>
+      </div>
+    </div>
+    <div class="reveal">
+      <div class="no-portfolio-box">
+        <div class="no-port-icon">🔒</div>
+        <div class="no-port-title">چرا نمونه کار نمایش نمی‌دهیم؟</div>
+        <div class="no-port-text">به احترام تعهد محرمانگی با تمام مشتریان، اطلاعات پنل، آمار فروش و هویت فروشندگان را منتشر نمی‌کنیم — حتی با رضایت آن‌ها.<br/><br/>این همان تعهدی است که برای پنل شما هم رعایت خواهیم کرد.</div>
+        <div class="no-port-badge">✅ تعهد امنیت = اعتماد واقعی</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- RESULTS -->
+<section class="results" id="results">
+  <div class="results-header reveal">
+    <div class="section-tag">نتایج میانگین</div>
+    <h2 class="section-title">اعداد حرف می‌زنند</h2>
+    <p class="section-sub">میانگین نتایج مشتریان ما در ۳ ماه اول همکاری</p>
+  </div>
+  <div class="results-grid reveal">
+    <div class="result-card"><div class="result-num blue">۳×</div><div class="result-label">افزایش فروش میانگین</div></div>
+    <div class="result-card"><div class="result-num green">۹۵٪+</div><div class="result-label">امتیاز پنل پس از همکاری</div></div>
+    <div class="result-card"><div class="result-num blue">۲۴ساعت</div><div class="result-label">زمان شروع همکاری</div></div>
+    <div class="result-card"><div class="result-num red">۰</div><div class="result-label">تیکت بی‌پاسخ مشتریان ما</div></div>
+  </div>
+</section>
+
+<!-- PRICING -->
+<!-- TESTIMONIALS -->
+<section class="testimonials" id="testimonials">
+  <div class="testimonials-header reveal">
+    <div class="section-tag">نظرات فروشندگان</div>
+    <h2 class="section-title">آن‌ها به سلرو اعتماد کردند</h2>
+    <p class="section-sub">به احترام حریم خصوصی، نام کامل و اطلاعات پنل نمایش داده نمی‌شود.</p>
+  </div>
+  <div class="testi-grid">
+    <article class="testi-card reveal">
+      <div class="stars">★★★★★</div>
+      <p class="testi-text">امتیاز پنلم از ۶۸ به ۹۵ رسید. فروشم تقریباً ۲ برابر شده. دیگه نگران تیکت‌ها و خطاها نیستم.</p>
+      <div class="testi-author">
+        <div class="testi-avatar" style="background:var(--blue)">ع.ر</div>
+        <div><div class="testi-name">ع. ر</div><div class="testi-role">فروشنده لوازم الکترونیک</div><div class="testi-anonymous">🔒 نام کامل به درخواست سلر محفوظ است</div></div>
+      </div>
+    </article>
+    <article class="testi-card reveal">
+      <div class="stars">★★★★★</div>
+      <p class="testi-text">تازه‌کار بودم و اصلاً بلد نبودم. سلرو از صفر کمک کرد — اکانت، محصول، همه چیز. الان ماهی ۴۰ تا سفارش دارم.</p>
+      <div class="testi-author">
+        <div class="testi-avatar" style="background:var(--red)">م.ک</div>
+        <div><div class="testi-name">م. ک</div><div class="testi-role">فروشنده پوشاک</div><div class="testi-anonymous">🔒 نام کامل به درخواست سلر محفوظ است</div></div>
+      </div>
+    </article>
+    <article class="testi-card reveal">
+      <div class="stars">★★★★★</div>
+      <p class="testi-text">کنسلی‌هام به صفر رسیده. سئو محصولاتم خیلی بهتر شده و بازدید بیشتری دارم. پیشنهاد می‌دم به همه سلرها.</p>
+      <div class="testi-author">
+        <div class="testi-avatar" style="background:#166534">ح.م</div>
+        <div><div class="testi-name">ح. م</div><div class="testi-role">فروشنده لوازم خانگی</div><div class="testi-anonymous">🔒 نام کامل به درخواست سلر محفوظ است</div></div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="faq" id="faq">
+  <div class="faq-inner">
+    <div class="reveal">
+      <div class="section-tag">سوالات متداول</div>
+      <h2 class="section-title">سوال دارید؟</h2>
+      <p class="section-sub">صادقانه پاسخ می‌دهیم.</p>
+      <a href="#contact" class="btn-primary" style="margin-top:2rem">تماس با ما</a>
+    </div>
+    <div class="faq-list reveal">
+      <div class="faq-item"><div class="faq-q" role="button" tabindex="0" aria-expanded="false">آیا اطلاعات پنل من امن است؟<div class="faq-icon">+</div></div><div class="faq-a"><div class="faq-a-inner">بله. فقط دسترسی عملیاتی محدود می‌گیریم. رمز اصلی، اطلاعات بانکی و مالی نزد شما می‌ماند. قرارداد محرمانگی کامل داریم و هر زمان می‌توانید دسترسی را قطع کنید.</div></div></div>
+      <div class="faq-item"><div class="faq-q" role="button" tabindex="0" aria-expanded="false">برای تازه‌کارها هم مناسبه؟<div class="faq-icon">+</div></div><div class="faq-a"><div class="faq-a-inner">بله! از ثبت اکانت اولیه دیجی‌کالا تا راه‌اندازی کامل پنل کنارتانیم. نیازی نیست قبلاً تجربه داشته باشید.</div></div></div>
+      <div class="faq-item"><div class="faq-q" role="button" tabindex="0" aria-expanded="false">چه مدت طول می‌کشد نتیجه ببینم؟<div class="faq-icon">+</div></div><div class="faq-a"><div class="faq-a-inner">بهبود امتیاز پنل معمولاً در ۱ تا ۲ هفته اول مشهود است. افزایش فروش از هفته دوم تا ماه دوم شروع می‌شود.</div></div></div>
+      <div class="faq-item"><div class="faq-q" role="button" tabindex="0" aria-expanded="false">قیمت‌ها چقدر است؟<div class="faq-icon">+</div></div><div class="faq-a"><div class="faq-a-inner">قیمت بر اساس تعداد محصولات، حجم کار و پلن انتخابی مشخص می‌شود. مشاوره اولیه کاملاً رایگان است و بعد پیشنهاد دقیق می‌دهیم.</div></div></div>
+      <div class="faq-item"><div class="faq-q" role="button" tabindex="0" aria-expanded="false">قرارداد اجباری دارید؟<div class="faq-icon">+</div></div><div class="faq-a"><div class="faq-a-inner">خیر. حداقل ۱ ماه همکاری پیشنهاد می‌دهیم ولی هر زمان خواستید می‌توانید همکاری را پایان دهید.</div></div></div>
+      <div class="faq-item"><div class="faq-q" role="button" tabindex="0" aria-expanded="false">گزارش کار چطور ارائه می‌شود؟<div class="faq-icon">+</div></div><div class="faq-a"><div class="faq-a-inner">بسته به پلن، گزارش هفتگی یا ماهانه از وضعیت پنل، فروش، خطاهای رفع‌شده و اقدامات انجام‌شده ارائه می‌دهیم.</div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact-section" id="contact">
+  <div class="contact-inner">
+    <div class="reveal">
+      <div class="section-tag">شروع همکاری</div>
+      <h2 class="contact-info" style="font-size:clamp(1.8rem,3vw,2.5rem);font-weight:900;letter-spacing:-0.03em;margin-bottom:1rem">بررسی رایگان<br/>پنل شما</h2>
+      <p style="font-size:0.95rem;color:var(--gray);line-height:1.8;margin-bottom:2rem">همین الان تماس بگیرید — وضعیت پنل فروشندگی‌تان را رایگان بررسی می‌کنیم و پیشنهاد دقیق می‌دهیم.</p>
+      <div class="contact-links">
+        <a href="tel:09103448593" class="contact-link">
+          <div class="contact-link-icon" style="background:var(--blue-light)">📞</div>
+          <div><div style="font-size:0.78rem;color:var(--gray);font-weight:500">تماس مستقیم</div>09103448593</div>
+        </a>
+        <a href="https://t.me/amirfa404" target="_blank" class="contact-link">
+          <div class="contact-link-icon" style="background:#e3f2fd">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="#1a73e8"><path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.894 8.221-1.97 9.28c-.145.658-.537.818-1.084.508l-3-2.21-1.447 1.394c-.16.16-.295.295-.605.295l.213-3.053 5.56-5.023c.242-.213-.054-.333-.373-.12L7.26 13.593l-2.94-.918c-.64-.203-.652-.64.135-.954l11.566-4.461c.537-.194 1.006.131.873.961z"/></svg>
+          </div>
+          <div><div style="font-size:0.78rem;color:var(--gray);font-weight:500">تلگرام</div>@amirfa404</div>
+        </a>
+        <a href="https://instagram.com/Amirfa03" target="_blank" class="contact-link">
+          <div class="contact-link-icon" style="background:#fce4ec">📸</div>
+          <div><div style="font-size:0.78rem;color:var(--gray);font-weight:500">اینستاگرام</div>@Amirfa03</div>
+        </a>
+      </div>
+    </div>
+    <div class="contact-form reveal">
+      <h3>فرم درخواست مشاوره رایگان</h3>
+      <form id="contactForm">
+        <div class="form-group">
+          <label>نام و نام خانوادگی</label>
+          <input type="text" name="name" placeholder="مثلاً: علی رضایی" required/>
+        </div>
+        <div class="form-group">
+          <label>شماره تماس</label>
+          <input type="tel" name="phone" placeholder="09xxxxxxxxx" style="direction:ltr;text-align:right" required/>
+        </div>
+        <div class="form-group">
+          <label>وضعیت شما</label>
+          <select name="status" required>
+            <option value="">انتخاب کنید...</option>
+            <option value="تازه_کار">تازه‌کار هستم و می‌خواهم سلر شوم</option>
+            <option value="رشد_فروش">سلر هستم و می‌خواهم فروشم بیشتر شود</option>
+            <option value="مشکل_پنل">سلر هستم و مشکل پنل دارم</option>
+            <option value="بدون_وقت">سلر هستم و وقت ندارم پنل مدیریت کنم</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>توضیح کوتاه (اختیاری)</label>
+          <textarea name="message" placeholder="وضعیت فعلی پنل یا سوال خود را بنویسید..."></textarea>
+        </div>
+        <button type="submit" class="form-submit">ارسال درخواست مشاوره رایگان</button>
+        <div id="formMessage" style="margin-top:1rem;padding:0.8rem;border-radius:10px;text-align:center;display:none;font-weight:600;font-size:0.9rem"></div>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer role="contentinfo">
+  <div class="footer-top">
+    <div class="footer-brand"><img src="logo.png" alt="سلرو" style="height:44px;object-fit:contain"/><p>خدمات تخصصی مدیریت پنل و افزایش فروش فروشندگان دیجی‌کالا در تهران.</p></div>
+    <div class="footer-col"><h4>تازه‌کارها</h4><ul>
+      <li><a href="services/account.html">ثبت اکانت دیجی‌کالا</a></li>
+      <li><a href="services/training.html">اکانت + آموزش</a></li>
+      <li><a href="services/full-manage.html">پکیج کامل</a></li>
+    </ul></div>
+    <div class="footer-col"><h4>حرفه‌ای‌ها</h4><ul>
+      <li><a href="services/pro-basic.html">پلن پایه</a></li>
+      <li><a href="services/pro-mid.html">پلن حرفه‌ای</a></li>
+      <li><a href="services/pro-vip.html">پلن VIP</a></li>
+    </ul></div>
+    <div class="footer-col"><h4>شرکت</h4><ul>
+      <li><a href="index.html">صفحه اصلی</a></li>
+      <li><a href="about.html">درباره ما</a></li>
+      <li><a href="blog/index.html">بلاگ</a></li>
+      <li><a href="index.html#contact">تماس</a></li>
+    </ul></div>
+    <div class="footer-col"><h4>تماس</h4><ul>
+      <li><a href="tel:09103448593">📞 09103448593</a></li>
+      <li><a href="https://t.me/amirfa404" target="_blank">✈️ @amirfa404</a></li>
+      <li><a href="https://instagram.com/Amirfa03" target="_blank">📸 @Amirfa03</a></li>
+    </ul></div>
+  </div>
+  <div class="footer-bottom">
+    <span>© ۱۴۰۴ سلرو — تمام حقوق محفوظ است</span>
+    <span>طراحی توسط <a href="https://sitemiz.ir" target="_blank">SiteMiz.ir</a></span>
+  </div>
+</footer>
+
+
+<!-- دکمه شناور تماس -->
+<div style="position:fixed;bottom:2rem;right:2rem;z-index:999;display:flex;flex-direction:column;gap:0.6rem;align-items:flex-end" id="float-btns">
+  <div id="float-menu" style="display:none;flex-direction:column;gap:0.5rem;align-items:flex-end;margin-bottom:0.3rem">
+    <a href="tel:09103448593" style="display:flex;align-items:center;gap:0.6rem;background:white;color:var(--dark);padding:0.6rem 1rem;border-radius:100px;font-size:0.82rem;font-weight:700;text-decoration:none;box-shadow:0 4px 20px rgba(0,0,0,0.12);white-space:nowrap;transition:all 0.2s" onmouseover="this.style.background='var(--blue)';this.style.color='white'" onmouseout="this.style.background='white';this.style.color='var(--dark)'">
+      <span>📞</span> تماس مستقیم
+    </a>
+    <a href="https://t.me/amirfa404" target="_blank" style="display:flex;align-items:center;gap:0.6rem;background:white;color:var(--dark);padding:0.6rem 1rem;border-radius:100px;font-size:0.82rem;font-weight:700;text-decoration:none;box-shadow:0 4px 20px rgba(0,0,0,0.12);white-space:nowrap;transition:all 0.2s" onmouseover="this.style.background='#0088cc';this.style.color='white'" onmouseout="this.style.background='white';this.style.color='var(--dark)'">
+      <span>✈️</span> تلگرام
+    </a>
+    <a href="https://instagram.com/Amirfa03" target="_blank" style="display:flex;align-items:center;gap:0.6rem;background:white;color:var(--dark);padding:0.6rem 1rem;border-radius:100px;font-size:0.82rem;font-weight:700;text-decoration:none;box-shadow:0 4px 20px rgba(0,0,0,0.12);white-space:nowrap;transition:all 0.2s" onmouseover="this.style.background='#e1306c';this.style.color='white'" onmouseout="this.style.background='white';this.style.color='var(--dark)'">
+      <span>📸</span> اینستاگرام
+    </a>
+  </div>
+  <button onclick="toggleFloat()" id="float-main" style="width:56px;height:56px;border-radius:50%;background:linear-gradient(135deg,var(--blue),var(--red));color:white;border:none;cursor:pointer;box-shadow:0 4px 20px rgba(26,42,108,0.35);font-size:1.4rem;display:flex;align-items:center;justify-content:center;transition:all 0.3s" title="تماس با ما">
+    💬
+  </button>
+</div>
+<script>
+function toggleFloat(){
+  const menu = document.getElementById('float-menu');
+  const btn = document.getElementById('float-main');
+  const open = menu.style.display === 'flex';
+  menu.style.display = open ? 'none' : 'flex';
+  btn.style.transform = open ? '' : 'rotate(45deg)';
+  btn.textContent = open ? '💬' : '✕';
+}
+</script>
+
+<button class="scroll-top" id="scrollTop">↑</button>
+<script src="main.js"></script>
+
+<!-- MODALS -->
+
+<div class="modal-overlay" id="modal-pro-basic" onclick="if(event.target===this)closeModal('modal-pro-basic')">
+  <div class="modal-box">
+    <button class="modal-close" onclick="closeModal('modal-pro-basic')">✕</button>
+    <div class="modal-icon">⚙️</div>
+    <div class="modal-tag" style="background:var(--blue-light);color:var(--blue)">سلر حرفه‌ای</div>
+    <div class="modal-title">مدیریت پنل + رفع خطا و تیکت</div>
+    <div class="modal-desc">برای سلرهایی که پنل فعال دارند ولی وقت رسیدگی روزانه ندارند. ما خطاها را رفع می‌کنیم، تیکت‌ها را جواب می‌دهیم و امتیاز پنلتان را بالا نگه می‌داریم.</div>
+    <ul class="modal-list">
+      <li><span style="background:var(--blue-light);color:var(--blue);width:20px;height:20px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:0.65rem;font-weight:800;flex-shrink:0">✓</span>مدیریت روزانه پنل فروشندگی</li>
+      <li><span style="background:var(--blue-light);color:var(--blue);width:20px;height:20px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:0.65rem;font-weight:800;flex-shrink:0">✓</span>رفع فوری تمام خطاها و هشدارهای پنل</li>
+      <li><span style="background:var(--blue-light);color:var(--blue);width:20px;height:20px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:0.65rem;font-weight:800;flex-shrink:0">✓</span>پاسخ سریع به تمام تیکت‌های دیجی‌کالا</li>
+      <li><span style="background:var(--blue-light);color:var(--blue);width:20px;height:20px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:0.65rem;font-weight:800;flex-shrink:0">✓</span>به‌روزرسانی موجودی و قیمت‌ها</li>
+      <li><span style="background:var(--blue-light);color:var(--blue);width:20px;height:20px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:0.65rem;font-weight:800;flex-shrink:0">✓</span>گزارش ماهانه از وضعیت پنل</li>
+    </ul>
+    <div class="modal-actions">
+      <a href="services/pro-basic.html" style="background:var(--blue-light);color:var(--blue);border:1.5px solid var(--blue)">اطلاعات بیشتر</a>
+      <a href="tel:09103448593" style="background:var(--blue);color:white">📞 تماس بگیرید</a>
+    </div>
+  </div>
+</div>
+
+<div class="modal-overlay" id="modal-pro-vip" onclick="if(event.target===this)closeModal('modal-pro-vip')">
+  <div class="modal-box">
+    <button class="modal-close" onclick="closeModal('modal-pro-vip')">✕</button>
+    <div class="modal-icon">🏆</div>
+    <div class="modal-tag" style="background:var(--dark);color:white">سلر VIP — کامل‌ترین پلن</div>
+    <div class="modal-title">همه خدمات یکجا</div>
+    <div class="modal-desc">کامل‌ترین پلن سلرو برای سلرهای حرفه‌ای — مدیریت، سئو، افزایش فروش، مشاوره و گزارش هفتگی. همه چیز زیر یک سقف.</div>
+    <ul class="modal-list">
+      <li><span style="background:var(--red-light);color:var(--red);width:20px;height:20px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:0.65rem;font-weight:800;flex-shrink:0">✓</span>همه موارد پلن مدیریت پنل</li>
+      <li><span style="background:var(--red-light);color:var(--red);width:20px;height:20px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:0.65rem;font-weight:800;flex-shrink:0">✓</span>سئو و بهینه‌سازی صفحات محصول</li>
+      <li><span style="background:var(--red-light);color:var(--red);width:20px;height:20px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:0.65rem;font-weight:800;flex-shrink:0">✓</span>مشاوره افزایش فروش و استراتژی</li>
+      <li><span style="background:var(--red-light);color:var(--red);width:20px;height:20px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:0.65rem;font-weight:800;flex-shrink:0">✓</span>تحلیل رقبا و قیمت‌گذاری هوشمند</li>
+      <li><span style="background:var(--red-light);color:var(--red);width:20px;height:20px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:0.65rem;font-weight:800;flex-shrink:0">✓</span>گزارش هفتگی تخصصی + مدیر اختصاصی</li>
+    </ul>
+    <div class="modal-actions">
+      <a href="services/pro-vip.html" style="background:var(--red-light);color:var(--red);border:1.5px solid var(--red)">اطلاعات بیشتر</a>
+      <a href="tel:09103448593" style="background:var(--red);color:white">📞 تماس بگیرید</a>
+    </div>
+  </div>
+</div>
+
+<div class="modal-overlay" id="modal-account" onclick="if(event.target===this)closeModal('modal-account')">
+  <div class="modal-box">
+    <button class="modal-close" onclick="closeModal('modal-account')">✕</button>
+    <div class="modal-icon">🆔</div>
+    <div class="modal-tag" style="background:var(--blue-light);color:var(--blue)">سرویس پایه</div>
+    <div class="modal-title">ثبت اکانت فروشنده دیجی‌کالا</div>
+    <div class="modal-desc">می‌خواهید در دیجی‌کالا بفروشید اما نمی‌دانید از کجا شروع کنید؟ ما کل فرآیند ثبت‌نام را برای شما انجام می‌دهیم و پنل آماده تحویل می‌دهیم.</div>
+    <ul class="modal-list">
+      <li style="--c:var(--blue)"><span style="background:var(--blue-light);color:var(--blue);width:20px;height:20px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:0.65rem;font-weight:800;flex-shrink:0">✓</span>ثبت‌نام کامل در پنل فروشندگان دیجی‌کالا</li>
+      <li><span style="background:var(--blue-light);color:var(--blue);width:20px;height:20px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:0.65rem;font-weight:800;flex-shrink:0">✓</span>تکمیل اطلاعات حقیقی یا حقوقی</li>
+      <li><span style="background:var(--blue-light);color:var(--blue);width:20px;height:20px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:0.65rem;font-weight:800;flex-shrink:0">✓</span>بارگذاری مدارک و پیگیری تأیید</li>
+      <li><span style="background:var(--blue-light);color:var(--blue);width:20px;height:20px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:0.65rem;font-weight:800;flex-shrink:0">✓</span>تحویل پنل آماده در کمتر از ۴۸ ساعت</li>
+      <li><span style="background:var(--blue-light);color:var(--blue);width:20px;height:20px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:0.65rem;font-weight:800;flex-shrink:0">✓</span>پشتیبانی ۱ هفته‌ای رایگان پس از تحویل</li>
+    </ul>
+    <div class="modal-actions">
+      <a href="services/account.html" style="background:var(--blue-light);color:var(--blue);border:1.5px solid var(--blue)">اطلاعات بیشتر</a>
+      <a href="tel:09103448593" style="background:var(--blue);color:white">📞 تماس بگیرید</a>
+    </div>
+  </div>
+</div>
+
+<div class="modal-overlay" id="modal-training" onclick="if(event.target===this)closeModal('modal-training')">
+  <div class="modal-box">
+    <button class="modal-close" onclick="closeModal('modal-training')">✕</button>
+    <div class="modal-icon">🎓</div>
+    <div class="modal-tag" style="background:var(--blue);color:white">سرویس کامل — پیشنهاد ویژه</div>
+    <div class="modal-title">اکانت + آموزش کامل پنل</div>
+    <div class="modal-desc">علاوه بر ثبت اکانت، تمام پنل دیجی‌کالا را به شما آموزش می‌دهیم. از ثبت محصول تا مدیریت سفارش — کاملاً مستقل می‌شوید.</div>
+    <ul class="modal-list">
+      <li><span style="background:rgba(255,255,255,0.2);color:var(--blue);width:20px;height:20px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:0.65rem;font-weight:800;flex-shrink:0;background:var(--blue-light)">✓</span>همه موارد پلن ثبت اکانت</li>
+      <li><span style="background:var(--blue-light);color:var(--blue);width:20px;height:20px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:0.65rem;font-weight:800;flex-shrink:0">✓</span>آموزش کامل پنل فروشندگی دیجی‌کالا</li>
+      <li><span style="background:var(--blue-light);color:var(--blue);width:20px;height:20px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:0.65rem;font-weight:800;flex-shrink:0">✓</span>آموزش ثبت و بهینه‌سازی محصول</li>
+      <li><span style="background:var(--blue-light);color:var(--blue);width:20px;height:20px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:0.65rem;font-weight:800;flex-shrink:0">✓</span>آموزش مدیریت سفارش و مرجوعی</li>
+      <li><span style="background:var(--blue-light);color:var(--blue);width:20px;height:20px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:0.65rem;font-weight:800;flex-shrink:0">✓</span>پشتیبانی ۱ ماهه رایگان</li>
+    </ul>
+    <div class="modal-actions">
+      <a href="services/training.html" style="background:var(--blue-light);color:var(--blue);border:1.5px solid var(--blue)">اطلاعات بیشتر</a>
+      <a href="tel:09103448593" style="background:var(--red);color:white">📞 تماس بگیرید</a>
+    </div>
+  </div>
+</div>
+
+<div class="modal-overlay" id="modal-fullmanage" onclick="if(event.target===this)closeModal('modal-fullmanage')">
+  <div class="modal-box">
+    <button class="modal-close" onclick="closeModal('modal-fullmanage')">✕</button>
+    <div class="modal-icon">🚀</div>
+    <div class="modal-tag" style="background:var(--red-light);color:var(--red)">سرویس VIP</div>
+    <div class="modal-title">اکانت + آموزش + مدیریت کامل</div>
+    <div class="modal-desc">کامل‌ترین پکیج سلرو — از ثبت اکانت تا مدیریت روزانه پنل. شما فقط کالا تأمین کنید، بقیه با ماست.</div>
+    <ul class="modal-list">
+      <li><span style="background:var(--red-light);color:var(--red);width:20px;height:20px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:0.65rem;font-weight:800;flex-shrink:0">✓</span>همه موارد پلن‌های قبلی</li>
+      <li><span style="background:var(--red-light);color:var(--red);width:20px;height:20px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:0.65rem;font-weight:800;flex-shrink:0">✓</span>مدیریت روزانه پنل فروشندگی</li>
+      <li><span style="background:var(--red-light);color:var(--red);width:20px;height:20px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:0.65rem;font-weight:800;flex-shrink:0">✓</span>بهینه‌سازی و سئو محصولات</li>
+      <li><span style="background:var(--red-light);color:var(--red);width:20px;height:20px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:0.65rem;font-weight:800;flex-shrink:0">✓</span>گزارش هفتگی + مشاوره رشد</li>
+      <li><span style="background:var(--red-light);color:var(--red);width:20px;height:20px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:0.65rem;font-weight:800;flex-shrink:0">✓</span>مدیر اختصاصی پنل شما</li>
+    </ul>
+    <div class="modal-actions">
+      <a href="services/full-manage.html" style="background:var(--red-light);color:var(--red);border:1.5px solid var(--red)">اطلاعات بیشتر</a>
+      <a href="tel:09103448593" style="background:var(--red);color:white">📞 تماس بگیرید</a>
+    </div>
+  </div>
+</div>
+
+<script>
+function openModal(id){document.getElementById(id).classList.add('open');document.body.style.overflow='hidden';}
+function closeModal(id){document.getElementById(id).classList.remove('open');document.body.style.overflow='';}
+document.addEventListener('keydown',e=>{if(e.key==='Escape'){document.querySelectorAll('.modal-overlay.open').forEach(m=>m.classList.remove('open'));document.body.style.overflow='';}});
+</script>
+<script>
+document.getElementById("contactForm").addEventListener("submit", async (e) => {
+  e.preventDefault();
+  const form = e.target;
+  const btn = form.querySelector(".form-submit");
+  const msg = document.getElementById("formMessage");
+  
+  btn.disabled = true;
+  btn.style.opacity = "0.5";
+  btn.textContent = "در حال ارسال...";
+  
+  const formData = new FormData(form);
+  
+  try {
+    const res = await fetch("contact.php", {
+      method: "POST",
+      body: formData,
+    });
+    
+    const data = await res.json();
+    
+    msg.style.display = "block";
+    if (data.success) {
+      msg.style.background = "#dcfce7";
+      msg.style.color = "#166534";
+      msg.textContent = "✓ " + data.message;
+      form.reset();
+      btn.textContent = "ارسال درخواست مشاوره رایگان";
+      setTimeout(() => { msg.style.display = "none"; }, 5000);
+    } else {
+      msg.style.background = "#fee2e2";
+      msg.style.color = "#991b1b";
+      msg.textContent = "✗ " + data.message;
+      btn.textContent = "ارسال درخواست مشاوره رایگان";
+    }
+  } catch (err) {
+    msg.style.display = "block";
+    msg.style.background = "#fee2e2";
+    msg.style.color = "#991b1b";
+    msg.textContent = "خطای اتصال — دوباره تلاش کنید";
+    btn.textContent = "ارسال درخواست مشاوره رایگان";
+  }
+  
+  btn.disabled = false;
+  btn.style.opacity = "1";
+});
+</script>
+<div class="modal-overlay" id="modal-pro-mid" onclick="if(event.target===this)closeModal('modal-pro-mid')">
+  <div class="modal-box">
+    <button class="modal-close" onclick="closeModal('modal-pro-mid')">✕</button>
+    <div class="modal-icon">🚀</div>
+    <div class="modal-tag" style="background:var(--blue);color:white">پلن حرفه‌ای — محبوب‌ترین</div>
+    <div class="modal-title">مدیریت + سئو + گزارش هفتگی</div>
+    <div class="modal-desc">برای سلرهایی که می‌خواهند علاوه بر مدیریت پنل، فروش‌شان هم رشد کند. سئو محصولات + گزارش هفتگی + قیمت‌گذاری هوشمند.</div>
+    <ul class="modal-list">
+      <li><span style="background:var(--blue-light);color:var(--blue);width:20px;height:20px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:0.65rem;font-weight:800;flex-shrink:0">✓</span>مدیریت روزانه پنل</li>
+      <li><span style="background:var(--blue-light);color:var(--blue);width:20px;height:20px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:0.65rem;font-weight:800;flex-shrink:0">✓</span>رفع فوری خطاها و تیکت‌ها</li>
+      <li><span style="background:var(--blue-light);color:var(--blue);width:20px;height:20px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:0.65rem;font-weight:800;flex-shrink:0">✓</span>سئو و بهینه‌سازی صفحات محصول</li>
+      <li><span style="background:var(--blue-light);color:var(--blue);width:20px;height:20px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:0.65rem;font-weight:800;flex-shrink:0">✓</span>گزارش هفتگی تخصصی</li>
+      <li><span style="background:var(--blue-light);color:var(--blue);width:20px;height:20px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:0.65rem;font-weight:800;flex-shrink:0">✓</span>قیمت‌گذاری هوشمند و رقابتی</li>
+    </ul>
+    <div class="modal-actions">
+      <a href="services/pro-mid.html" style="background:var(--blue-light);color:var(--blue);border:1.5px solid var(--blue)">اطلاعات بیشتر</a>
+      <a href="tel:09103448593" style="background:var(--blue);color:white">📞 تماس بگیرید</a>
+    </div>
+  </div>
+</div>
+<script id="logo-anim-js">
+(function(){
+  const p=document.getElementById('logo-popup');
+  if(!p)return;
+  function show(){p.style.animation='logoPopIn 0.4s cubic-bezier(0.34,1.56,0.64,1) forwards';setTimeout(hide,2500);}
+  function hide(){p.style.animation='logoPopOut 0.35s ease forwards';setTimeout(show,3000);}
+  setTimeout(show,1500);
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8"/><meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="description" content="امیر محمد فراهانی — متخصص مدیریت پنل فروشندگان دیجی‌کالا در تهران با ۳ سال تجربه حرفه‌ای. بنیان‌گذار سلرو و مشاور رشد فروش در دیجی‌کالا."/>
+  <meta name="keywords" content="امیر محمد فراهانی, متخصص دیجی کالا تهران, مدیریت پنل دیجی کالا, سلرو selleroo, فروشنده دیجی کالا تهران"/>
+    <meta name="google-site-verification" content="gmcPsD3LmlaLlW1vLx6TVzC2FXG64TiY1kuxge7LM1M" />
+  <meta name="robots" content="index, follow"/>
+  <meta property="og:title" content="درباره سلرو | متخصص فروشندگان دیجی‌کالا"/>
+  <meta property="og:description" content="تیم سلرو با سال‌ها تجربه در مدیریت پنل فروشندگان دیجی‌کالا"/>
+  <title>سلرو | متخصص مدیریت پنل دیجی‌کالا در تهران</title>
+  <link rel="icon" type="image/x-icon" href="favicon.ico"/>
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+  <style>
+    .about-hero{min-height:60vh;padding:10rem 5% 5rem;background:linear-gradient(160deg,#f6f7fb 55%,#e8eeff 100%);display:flex;align-items:center;position:relative;overflow:hidden;}
+    .about-hero::before{content:'';position:absolute;width:500px;height:500px;border-radius:50%;background:radial-gradient(circle,rgba(26,42,108,0.07) 0%,transparent 70%);top:-100px;left:-150px;pointer-events:none;}
+    .about-hero-inner{max-width:700px;position:relative;z-index:2;}
+    .about-hero h1{font-size:clamp(2rem,4vw,3.2rem);font-weight:900;line-height:1.2;letter-spacing:-0.03em;opacity:0;animation:fadeUp 0.8s 0.3s forwards;}
+    .about-hero h1 span{color:var(--blue);}
+    .about-hero p{font-size:1.05rem;color:var(--gray);line-height:1.9;margin-top:1.2rem;opacity:0;animation:fadeUp 0.8s 0.5s forwards;max-width:600px;}
+
+    .story-section{background:var(--white);padding:5rem 5%;}
+    .story-inner{display:grid;grid-template-columns:1fr 1fr;gap:5rem;align-items:center;}
+    .story-text h2{font-size:clamp(1.8rem,3vw,2.5rem);font-weight:900;letter-spacing:-0.03em;margin-bottom:1.2rem;}
+    .story-text h2 span{color:var(--blue);}
+    .story-text p{font-size:0.95rem;color:var(--gray);line-height:2;margin-bottom:1rem;}
+    .story-stats{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-top:2rem;}
+    .story-stat{background:var(--bg);border-radius:16px;padding:1.5rem;text-align:center;}
+    .story-stat-num{font-size:2rem;font-weight:900;color:var(--blue);line-height:1;}
+    .story-stat-num.red{color:var(--red);}
+    .story-stat-label{font-size:0.78rem;color:var(--gray);margin-top:0.4rem;}
+    .story-visual{background:linear-gradient(135deg,var(--dark) 0%,#1a2a6c 60%,#8b0000 100%);border-radius:24px;padding:3rem 2.5rem;color:white;position:relative;overflow:hidden;}
+    .story-visual::before{content:'';position:absolute;width:300px;height:300px;border-radius:50%;background:rgba(255,255,255,0.03);top:-100px;left:-100px;}
+    .sv-title{font-size:0.85rem;font-weight:700;color:rgba(255,255,255,0.6);margin-bottom:2rem;}
+    .sv-item{display:flex;align-items:center;gap:1rem;padding:1rem;background:rgba(255,255,255,0.05);border-radius:12px;margin-bottom:0.8rem;border:1px solid rgba(255,255,255,0.08);}
+    .sv-icon{font-size:1.5rem;flex-shrink:0;}
+    .sv-text h4{font-size:0.88rem;font-weight:700;margin-bottom:0.2rem;}
+    .sv-text p{font-size:0.78rem;color:rgba(255,255,255,0.6);line-height:1.5;}
+
+    .values-section{background:var(--bg);padding:5rem 5%;}
+    .values-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;margin-top:3rem;}
+    .value-card{background:var(--white);border-radius:18px;padding:2rem;transition:all 0.3s;position:relative;overflow:hidden;}
+    .value-card::before{content:'';position:absolute;top:0;left:0;right:0;height:4px;background:linear-gradient(90deg,var(--blue),var(--red));}
+    .value-card:hover{transform:translateY(-5px);box-shadow:0 16px 40px rgba(26,42,108,0.08);}
+    .value-icon{font-size:2.5rem;margin-bottom:1rem;}
+    .value-card h3{font-size:1rem;font-weight:800;margin-bottom:0.6rem;}
+    .value-card p{font-size:0.84rem;color:var(--gray);line-height:1.8;}
+
+    .why-section{background:var(--white);padding:5rem 5%;}
+    .why-inner{display:grid;grid-template-columns:1fr 1fr;gap:5rem;align-items:start;}
+    .why-list{display:flex;flex-direction:column;gap:1rem;margin-top:2rem;}
+    .why-item{display:flex;align-items:flex-start;gap:1rem;padding:1.2rem;background:var(--bg);border-radius:14px;transition:all 0.2s;}
+    .why-item:hover{background:var(--blue-light);}
+    .why-icon{width:40px;height:40px;border-radius:10px;background:var(--blue);color:white;display:flex;align-items:center;justify-content:center;font-size:1.1rem;flex-shrink:0;}
+    .why-text h4{font-size:0.92rem;font-weight:800;margin-bottom:0.3rem;}
+    .why-text p{font-size:0.82rem;color:var(--gray);line-height:1.6;}
+
+    .promise-section{background:linear-gradient(135deg,var(--dark) 0%,#1a2a6c 60%,#8b0000 100%);padding:5rem 5%;color:white;}
+    .promise-inner{display:grid;grid-template-columns:1fr 1fr;gap:5rem;align-items:center;}
+    .promise-text h2{font-size:clamp(1.8rem,3vw,2.5rem);font-weight:900;letter-spacing:-0.03em;margin-bottom:1rem;}
+    .promise-text h2 span{color:#ff6b6b;}
+    .promise-text p{font-size:0.95rem;color:rgba(255,255,255,0.7);line-height:1.9;}
+    .promise-items{display:flex;flex-direction:column;gap:0.8rem;}
+    .promise-item{display:flex;align-items:center;gap:1rem;padding:1rem 1.2rem;background:rgba(255,255,255,0.05);border-radius:12px;border:1px solid rgba(255,255,255,0.08);}
+    .promise-check{width:32px;height:32px;border-radius:50%;background:rgba(94,206,200,0.2);color:#5ecec8;display:flex;align-items:center;justify-content:center;font-weight:800;flex-shrink:0;}
+    .promise-item-text{font-size:0.88rem;font-weight:600;}
+
+    @media(max-width:900px){
+      .story-inner,.why-inner,.promise-inner{grid-template-columns:1fr;}
+      .values-grid{grid-template-columns:1fr 1fr;}
+      .story-visual{display:none;}
+    }
+    @media(max-width:600px){
+      .values-grid{grid-template-columns:1fr;}
+      .story-stats{grid-template-columns:1fr 1fr;}
+    }
+  </style>
+<style id="logo-anim">
+@keyframes logoPopIn {
+  0%   { transform: translateY(-50%) scaleX(0); opacity: 0; }
+  100% { transform: translateY(-50%) scaleX(1); opacity: 1; }
+}
+@keyframes logoPopOut {
+  0%   { transform: translateY(-50%) scaleX(1); opacity: 1; }
+  100% { transform: translateY(-50%) scaleX(0); opacity: 0; }
+}
+</style>
+</head>
+<body>
+<nav id="navbar">
+  <a href="index.html" class="nav-logo" style="position:relative;overflow:visible">
+    <img src="logo.png" alt="سلرو" style="height:44px;width:auto;object-fit:contain"/>
+    <span id="logo-popup" style="position:absolute;right:52px;top:50%;transform:translateY(-50%) scaleX(0);transform-origin:right center;background:linear-gradient(135deg,var(--blue),var(--blue-mid));color:white;padding:0.35rem 0.9rem;border-radius:100px;font-size:0.8rem;font-weight:800;white-space:nowrap;box-shadow:0 4px 16px rgba(26,42,108,0.3);pointer-events:none;transition:transform 0.4s cubic-bezier(0.34,1.56,0.64,1),opacity 0.4s;opacity:0">سلرو</span>
+  </a>
+    <ul class="nav-links">
+    <li><a href="index.html#offer">خدمات</a></li>
+    <li><a href="index.html#new-sellers">تازه‌کارها</a></li>
+    <li><a href="index.html#pro-sellers">حرفه‌ای‌ها</a></li>
+    <li><a href="about.html">درباره ما</a></li>
+    <li><a href="blog/index.html">بلاگ</a></li>
+    <li><a href="index.html#contact" class="nav-cta">مشاوره رایگان</a></li>
+  </ul>
+  <button class="hamburger"><span></span><span></span><span></span></button>
+</nav>
+<div class="mobile-menu">
+  <a href="index.html#offer">خدمات</a>
+  <a href="index.html#new-sellers">تازه‌کارها</a>
+  <a href="index.html#pro-sellers">حرفه‌ای‌ها</a>
+  <a href="about.html">درباره ما</a>
+  <a href="blog/index.html">بلاگ</a>
+  <a href="index.html#contact">مشاوره رایگان</a>
+</div>
+<div class="breadcrumb"><a href="index.html">خانه</a> ← <span>درباره ما</span></div>
+
+<main>
+<section class="about-hero">
+  <div class="about-hero-inner">
+    <div class="section-tag">درباره سلرو</div>
+    <h1> سلرو — متخصص فروشندگان دیجی‌کالا در ایران</h1>
+    <p>سلرو ، متخصص مدیریت پنل فروشندگان دیجی‌کالا با بیش از ۳ سال تجربه حرفه‌ای در تهران. هدف سلرو ساده است — فروش شما را بیشتر کنیم و دردسرهایتان را کم.</p>
+  </div>
+</section>
+
+<section class="story-section">
+  <div class="story-inner">
+    <div class="story-text reveal">
+      <div class="section-tag">داستان ما</div>
+      <h2>سلرو<br/>از <span>تجربه</span> به تخصص</h2>
+      <p>من امیر محمد فراهانی هستم — متخصص مدیریت پنل دیجی‌کالا از تهران. سلرو را از دل بیش از ۳ سال تجربه مستقیم با پنل دیجی‌کالا ساختم. کار با فروشندگان مختلف — از تازه‌کارهایی که نمی‌دانستند از کجا شروع کنند تا سلرهای حرفه‌ای با صدها محصول — به من آموخت که هر فروشنده نیازهای خاص خودش را دارد.</p>
+      <p>امروز با اطمینان می‌گویم: پنل دیجی‌کالا را از هر زاویه‌ای می‌شناسم — از ثبت اولین محصول تا مدیریت پنل‌های بزرگ. اگر دنبال یک متخصص واقعی دیجی‌کالا در تهران و سراسر کشور هستید، سلرو اینجاست.</p>
+      <div class="story-stats">
+        <div class="story-stat"><div class="story-stat-num">۵۰۰+</div><div class="story-stat-label">فروشنده موفق</div></div>
+        <div class="story-stat"><div class="story-stat-num red">۳×</div><div class="story-stat-label">میانگین رشد فروش</div></div>
+        <div class="story-stat"><div class="story-stat-num">۹۸٪</div><div class="story-stat-label">رضایت مشتریان</div></div>
+        <div class="story-stat"><div class="story-stat-num red">۰</div><div class="story-stat-label">تیکت بی‌پاسخ</div></div>
+      </div>
+    </div>
+    <div class="story-visual reveal">
+      <div class="sv-title">🏆 چرا سلرو متفاوت است؟</div>
+      <div class="sv-item"><div class="sv-icon">🎯</div><div class="sv-text"><h4>تخصص صد در صد دیجی‌کالا</h4><p>فقط روی دیجی‌کالا تمرکز داریم . همین تخصص است که نتیجه می‌دهد.</p></div></div>
+      <div class="sv-item"><div class="sv-icon">🔒</div><div class="sv-text"><h4>امنیت اطلاعات اول</h4><p>اطلاعات پنل مشتریان ما هرگز به اشتراک گذاشته نمی‌شود — این یک تعهد است.</p></div></div>
+      <div class="sv-item"><div class="sv-icon">📊</div><div class="sv-text"><h4>نتیجه‌محور</h4><p>هدف ما فقط بیشتر شدن فروش شماست — نه پر کردن وقت با کارهای بی‌نتیجه.</p></div></div>
+      <div class="sv-item"><div class="sv-icon">🤝</div><div class="sv-text"><h4>همکاری بلندمدت</h4><p>دنبال مشتری یک‌بار نیستیم — می‌خواهیم شریک بلندمدت رشد شما باشیم.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="values-section">
+  <div class="reveal" style="text-align:center;margin-bottom:1rem">
+    <div class="section-tag">ارزش‌های ما</div>
+    <h2 class="section-title">چه چیزی برایمان مهم است؟</h2>
+    <p class="section-sub" style="margin:0.8rem auto 0">اصولی که هر روز با آن‌ها کار می‌کنیم.</p>
+  </div>
+  <div class="values-grid">
+    <div class="value-card reveal">
+      <div class="value-icon">🔒</div>
+      <h3>امنیت و محرمانگی</h3>
+      <p>اطلاعات پنل و کسب‌وکار شما نزد ما کاملاً محفوظ است. این یک اصل خدشه‌ناپذیر برای ماست.</p>
+    </div>
+    <div class="value-card reveal">
+      <div class="value-icon">📈</div>
+      <h3>نتیجه‌گرایی</h3>
+      <p>هر کاری که انجام می‌دهیم باید به نتیجه ملموس منجر شود — افزایش فروش، بهبود امتیاز، کاهش مشکلات.</p>
+    </div>
+    <div class="value-card reveal">
+      <div class="value-icon">🤝</div>
+      <h3>صداقت و شفافیت</h3>
+      <p>گزارش شفاف، قیمت صادقانه و ارتباط صمیمانه. اگر چیزی امکان‌پذیر نباشد، صادقانه می‌گوییم.</p>
+    </div>
+    <div class="value-card reveal">
+      <div class="value-icon">⚡</div>
+      <h3>سرعت و دقت</h3>
+      <p>در دنیای دیجی‌کالا، سرعت مهم است. تیکت‌ها سریع جواب می‌گیرند، خطاها فوری رفع می‌شوند.</p>
+    </div>
+    <div class="value-card reveal">
+      <div class="value-icon">🎓</div>
+      <h3>یادگیری مستمر</h3>
+      <p>الگوریتم‌های دیجی‌کالا تغییر می‌کنند. ما همیشه به‌روز هستیم تا شما از تغییرات عقب نمانید.</p>
+    </div>
+    <div class="value-card reveal">
+      <div class="value-icon">💙</div>
+      <h3>مشتری اول</h3>
+      <p>موفقیت شما، موفقیت ماست. هر تصمیمی که می‌گیریم، اول از همه به نفع شما است.</p>
+    </div>
+  </div>
+</section>
+
+<section class="why-section">
+  <div class="why-inner">
+    <div class="reveal">
+      <div class="section-tag">چرا ما؟</div>
+      <h2 class="section-title">تفاوت سلرو<br/>با بقیه</h2>
+      <p class="section-sub">خیلی‌ها ادعا می‌کنند متخصص دیجی‌کالا هستند — ما فقط نتیجه نشان می‌دهیم.</p>
+    </div>
+    <div class="why-list reveal">
+      <div class="why-item"><div class="why-icon">🎯</div><div class="why-text"><h4>تخصص فقط دیجی‌کالا</h4><p>برخلاف آژانس‌های عمومی، ما فقط روی دیجی‌کالا تمرکز داریم. این یعنی عمق بیشتر و نتیجه بهتر.</p></div></div>
+      <div class="why-item"><div class="why-icon">📞</div><div class="why-text"><h4>دسترسی مستقیم</h4><p>با خود متخصص در تماسید، نه با یک اپراتور. جواب سوالاتتان سریع می‌رسد.</p></div></div>
+      <div class="why-item"><div class="why-icon">📊</div><div class="why-text"><h4>گزارش شفاف</h4><p>دقیقاً می‌دانید پولتان کجا خرج می‌شود و چه نتیجه‌ای داده است.</p></div></div>
+      <div class="why-item"><div class="why-icon">🔄</div><div class="why-text"><h4>بدون قرارداد اجباری</h4><p>هر زمان خواستید می‌توانید همکاری را پایان دهید — بدون هیچ محدودیتی.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="promise-section">
+  <div class="promise-inner">
+    <div class="promise-text reveal">
+      <h2>تعهد ما<br/>به <span>شما</span></h2>
+      <p>وقتی پنلتان را به سلرو می‌سپارید، این تعهدات را از ما دارید:</p>
+    </div>
+    <div class="promise-items reveal">
+      <div class="promise-item"><div class="promise-check">✓</div><div class="promise-item-text">اطلاعات پنل شما هرگز فاش نمی‌شود</div></div>
+      <div class="promise-item"><div class="promise-check">✓</div><div class="promise-item-text">گزارش شفاف از تمام کارهای انجام‌شده</div></div>
+      <div class="promise-item"><div class="promise-check">✓</div><div class="promise-item-text">پاسخگویی سریع — حداکثر در همان روز</div></div>
+      <div class="promise-item"><div class="promise-check">✓</div><div class="promise-item-text">قیمت ثابت — بدون هزینه پنهان</div></div>
+      <div class="promise-item"><div class="promise-check">✓</div><div class="promise-item-text">هر زمان خواستید دسترسی را قطع کنید</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="cta-section">
+  <h2>آماده‌اید با<br/><span>سلرو</span> شروع کنید؟</h2>
+  <p>مشاوره اولیه کاملاً رایگان است.</p>
+  <div class="cta-actions">
+    <a href="tel:09103448593" class="btn-red">📞 09103448593</a>
+    <a href="https://t.me/amirfa404" target="_blank" style="background:rgba(255,255,255,0.12);color:white;padding:1rem 2rem;border-radius:100px;font-weight:700;text-decoration:none;border:1px solid rgba(255,255,255,0.2)">✈️ تلگرام</a>
+  </div>
+</section>
+</main>
+
+<footer role="contentinfo">
+  <div class="footer-top">
+    <div class="footer-brand"><img src="logo.png" alt="سلرو" style="height:44px;object-fit:contain"/><p>خدمات تخصصی مدیریت پنل و افزایش فروش فروشندگان دیجی‌کالا در تهران.</p></div>
+    <div class="footer-col"><h4>تازه‌کارها</h4><ul>
+      <li><a href="services/account.html">ثبت اکانت دیجی‌کالا</a></li>
+      <li><a href="services/training.html">اکانت + آموزش</a></li>
+      <li><a href="services/full-manage.html">پکیج کامل</a></li>
+    </ul></div>
+    <div class="footer-col"><h4>حرفه‌ای‌ها</h4><ul>
+      <li><a href="services/pro-basic.html">پلن پایه</a></li>
+      <li><a href="services/pro-mid.html">پلن حرفه‌ای</a></li>
+      <li><a href="services/pro-vip.html">پلن VIP</a></li>
+    </ul></div>
+    <div class="footer-col"><h4>شرکت</h4><ul>
+      <li><a href="index.html">صفحه اصلی</a></li>
+      <li><a href="about.html">درباره ما</a></li>
+      <li><a href="blog/index.html">بلاگ</a></li>
+      <li><a href="index.html#contact">تماس</a></li>
+    </ul></div>
+    <div class="footer-col"><h4>تماس</h4><ul>
+      <li><a href="tel:09103448593">📞 09103448593</a></li>
+      <li><a href="https://t.me/amirfa404" target="_blank">✈️ @amirfa404</a></li>
+      <li><a href="https://instagram.com/Amirfa03" target="_blank">📸 @Amirfa03</a></li>
+    </ul></div>
+  </div>
+  <div class="footer-bottom">
+    <span>© ۱۴۰۴ سلرو — تمام حقوق محفوظ است</span>
+    <span>طراحی توسط <a href="https://sitemiz.ir" target="_blank">SiteMiz.ir</a></span>
+  </div>
+</footer>
+
+<!-- دکمه شناور تماس -->
+<div style="position:fixed;bottom:2rem;right:2rem;z-index:999;display:flex;flex-direction:column;gap:0.6rem;align-items:flex-end" id="float-btns">
+  <div id="float-menu" style="display:none;flex-direction:column;gap:0.5rem;align-items:flex-end;margin-bottom:0.3rem">
+    <a href="tel:09103448593" style="display:flex;align-items:center;gap:0.6rem;background:white;color:var(--dark);padding:0.6rem 1rem;border-radius:100px;font-size:0.82rem;font-weight:700;text-decoration:none;box-shadow:0 4px 20px rgba(0,0,0,0.12);white-space:nowrap;transition:all 0.2s" onmouseover="this.style.background='var(--blue)';this.style.color='white'" onmouseout="this.style.background='white';this.style.color='var(--dark)'">
+      <span>📞</span> تماس مستقیم
+    </a>
+    <a href="https://t.me/amirfa404" target="_blank" style="display:flex;align-items:center;gap:0.6rem;background:white;color:var(--dark);padding:0.6rem 1rem;border-radius:100px;font-size:0.82rem;font-weight:700;text-decoration:none;box-shadow:0 4px 20px rgba(0,0,0,0.12);white-space:nowrap;transition:all 0.2s" onmouseover="this.style.background='#0088cc';this.style.color='white'" onmouseout="this.style.background='white';this.style.color='var(--dark)'">
+      <span>✈️</span> تلگرام
+    </a>
+    <a href="https://instagram.com/Amirfa03" target="_blank" style="display:flex;align-items:center;gap:0.6rem;background:white;color:var(--dark);padding:0.6rem 1rem;border-radius:100px;font-size:0.82rem;font-weight:700;text-decoration:none;box-shadow:0 4px 20px rgba(0,0,0,0.12);white-space:nowrap;transition:all 0.2s" onmouseover="this.style.background='#e1306c';this.style.color='white'" onmouseout="this.style.background='white';this.style.color='var(--dark)'">
+      <span>📸</span> اینستاگرام
+    </a>
+  </div>
+  <button onclick="toggleFloat()" id="float-main" style="width:56px;height:56px;border-radius:50%;background:linear-gradient(135deg,var(--blue),var(--red));color:white;border:none;cursor:pointer;box-shadow:0 4px 20px rgba(26,42,108,0.35);font-size:1.4rem;display:flex;align-items:center;justify-content:center;transition:all 0.3s" title="تماس با ما">
+    💬
+  </button>
+</div>
+<script>
+function toggleFloat(){
+  const menu = document.getElementById('float-menu');
+  const btn = document.getElementById('float-main');
+  const open = menu.style.display === 'flex';
+  menu.style.display = open ? 'none' : 'flex';
+  btn.style.transform = open ? '' : 'rotate(45deg)';
+  btn.textContent = open ? '💬' : '✕';
+}
+</script>
+
+<button class="scroll-top" id="scrollTop">↑</button>
+<script src="main.js"></script>
+<script id="logo-anim-js">
+(function(){
+  const popup = document.getElementById('logo-popup');
+  if(!popup) return;
+  let visible = false;
+  function show(){
+    popup.style.animation = 'logoPopIn 0.4s cubic-bezier(0.34,1.56,0.64,1) forwards';
+    visible = true;
+    setTimeout(hide, 2500);
+  }
+  function hide(){
+    popup.style.animation = 'logoPopOut 0.35s ease forwards';
+    visible = false;
+    setTimeout(show, 3000);
+  }
+  setTimeout(show, 1500);
+})();
+</script>
+</body>
+</html>
